@@ -1,0 +1,3425 @@
+{
+  "upstream": {
+    "repository": "cdisc-org/core-contributor",
+    "revision": "94963e01df448f05bdbbc43a482661d4f30f7dac"
+  },
+  "files": [
+    {
+      "path": "CORE-000098/positive/01/data/unit-test-coreid-CG0116-positive.xlsx",
+      "replacement": "files/CORE-000098/positive/01/data/unit-test-coreid-CG0116-positive.xlsx",
+      "kind": "workbook",
+      "effect": "assembly",
+      "reason": "The Datasets sheet declares a sheet that is not present in the workbook, so the input cannot be assembled. Upstream execution covers only the sheets actually present; the phantom declarations are confirmed authoring mistakes and are deleted.",
+      "edits": [
+        {
+          "sheet": "Datasets",
+          "row": 2,
+          "before": {
+            "A": "ec.xpt",
+            "B": "Exposure as Collected"
+          },
+          "after": null
+        }
+      ]
+    },
+    {
+      "path": "CORE-000101/negative/01/data/unit-test-coreid-CG0427-negative.xlsx",
+      "replacement": "files/CORE-000101/negative/01/data/unit-test-coreid-CG0427-negative.xlsx",
+      "kind": "workbook",
+      "effect": "assembly",
+      "reason": "The Datasets sheet declares a sheet that is not present in the workbook, so the input cannot be assembled. Upstream execution covers only the sheets actually present; the phantom declarations are confirmed authoring mistakes and are deleted.",
+      "edits": [
+        {
+          "sheet": "Datasets",
+          "row": 2,
+          "before": {
+            "A": "dd.xpt",
+            "B": "Death Details"
+          },
+          "after": null
+        }
+      ]
+    },
+    {
+      "path": "CORE-000103/negative/01/data/unit-test-coreid-CG0429-negative.xlsx",
+      "replacement": "files/CORE-000103/negative/01/data/unit-test-coreid-CG0429-negative.xlsx",
+      "kind": "workbook",
+      "effect": "assembly",
+      "reason": "The Datasets sheet declares a sheet that is not present in the workbook, so the input cannot be assembled. Upstream execution covers only the sheets actually present; the phantom declarations are confirmed authoring mistakes and are deleted.",
+      "edits": [
+        {
+          "sheet": "Datasets",
+          "row": 4,
+          "before": {
+            "A": "ec.xpt",
+            "B": "Exposure as Collected"
+          },
+          "after": null
+        },
+        {
+          "sheet": "Datasets",
+          "row": 6,
+          "before": {
+            "A": "ml.xpt",
+            "B": "Meal Data"
+          },
+          "after": null
+        },
+        {
+          "sheet": "Datasets",
+          "row": 7,
+          "before": {
+            "A": "pr.xpt",
+            "B": "Procedures"
+          },
+          "after": null
+        },
+        {
+          "sheet": "Datasets",
+          "row": 8,
+          "before": {
+            "A": "su.xpt",
+            "B": "Substance Use"
+          },
+          "after": null
+        },
+        {
+          "sheet": "Datasets",
+          "row": 9,
+          "before": {
+            "A": "ae.xpt",
+            "B": "Adverse Events"
+          },
+          "after": null
+        },
+        {
+          "sheet": "Datasets",
+          "row": 10,
+          "before": {
+            "A": "be.xpt",
+            "B": "Biospecimen Events"
+          },
+          "after": null
+        },
+        {
+          "sheet": "Datasets",
+          "row": 11,
+          "before": {
+            "A": "ce.xpt",
+            "B": "Clinical Events"
+          },
+          "after": null
+        },
+        {
+          "sheet": "Datasets",
+          "row": 12,
+          "before": {
+            "A": "ds.xpt",
+            "B": "Disposition"
+          },
+          "after": null
+        },
+        {
+          "sheet": "Datasets",
+          "row": 14,
+          "before": {
+            "A": "da.xpt",
+            "B": "Product Accountability"
+          },
+          "after": null
+        },
+        {
+          "sheet": "Datasets",
+          "row": 15,
+          "before": {
+            "A": "eg.xpt",
+            "B": "ECG Test Results"
+          },
+          "after": null
+        },
+        {
+          "sheet": "Datasets",
+          "row": 16,
+          "before": {
+            "A": "fa.xpt",
+            "B": "Findings About Events or Interventions"
+          },
+          "after": null
+        }
+      ]
+    },
+    {
+      "path": "CORE-000104/positive/01/data/unit-test-coreid-CG0430-positive.xlsx",
+      "replacement": "files/CORE-000104/positive/01/data/unit-test-coreid-CG0430-positive.xlsx",
+      "kind": "workbook",
+      "effect": "assembly",
+      "reason": "The Datasets sheet declares a sheet that is not present in the workbook, so the input cannot be assembled. Upstream execution covers only the sheets actually present; the phantom declarations are confirmed authoring mistakes and are deleted.",
+      "edits": [
+        {
+          "sheet": "Datasets",
+          "row": 5,
+          "before": {
+            "A": "ex.xpt",
+            "B": "Exposure"
+          },
+          "after": null
+        },
+        {
+          "sheet": "Datasets",
+          "row": 6,
+          "before": {
+            "A": "ml.xpt",
+            "B": "Meal Data"
+          },
+          "after": null
+        },
+        {
+          "sheet": "Datasets",
+          "row": 7,
+          "before": {
+            "A": "pr.xpt",
+            "B": "Procedures"
+          },
+          "after": null
+        },
+        {
+          "sheet": "Datasets",
+          "row": 9,
+          "before": {
+            "A": "ae.xpt",
+            "B": "Adverse Events"
+          },
+          "after": null
+        },
+        {
+          "sheet": "Datasets",
+          "row": 10,
+          "before": {
+            "A": "be.xpt",
+            "B": "Biospecimen Events"
+          },
+          "after": null
+        },
+        {
+          "sheet": "Datasets",
+          "row": 11,
+          "before": {
+            "A": "ce.xpt",
+            "B": "Clinical Events"
+          },
+          "after": null
+        },
+        {
+          "sheet": "Datasets",
+          "row": 12,
+          "before": {
+            "A": "ds.xpt",
+            "B": "Disposition"
+          },
+          "after": null
+        },
+        {
+          "sheet": "Datasets",
+          "row": 13,
+          "before": {
+            "A": "mh.xpt",
+            "B": "Medical History"
+          },
+          "after": null
+        },
+        {
+          "sheet": "Datasets",
+          "row": 14,
+          "before": {
+            "A": "da.xpt",
+            "B": "Product Accountability"
+          },
+          "after": null
+        },
+        {
+          "sheet": "Datasets",
+          "row": 15,
+          "before": {
+            "A": "eg.xpt",
+            "B": "ECG Test Results"
+          },
+          "after": null
+        },
+        {
+          "sheet": "Datasets",
+          "row": 16,
+          "before": {
+            "A": "fa.xpt",
+            "B": "Findings About Events or Interventions"
+          },
+          "after": null
+        }
+      ]
+    },
+    {
+      "path": "CORE-000133/CG0426,TIG0580.4df36a40-f05f-4e15-ad75-83708bccfce7.yml",
+      "replacement": "files/CORE-000133/CG0426,TIG0580.4df36a40-f05f-4e15-ad75-83708bccfce7.yml",
+      "kind": "rule",
+      "effect": "rule",
+      "reason": "Lines 17 and 18 repeat the same mapping key Item: --STRESU inside one citation, which a duplicate-key-rejecting YAML parser cannot load. The duplicated second line is a simple authoring mistake and is deleted.",
+      "edits": [
+        {
+          "line": 18,
+          "location": "Authorities[0].Standards[0].References[0].Citations[0]",
+          "before": "                Item: --STRESU",
+          "delete": true
+        }
+      ]
+    },
+    {
+      "path": "CORE-000183/negative/01/data/unit-test-coreid-CG0318-negative.xlsx",
+      "replacement": "files/CORE-000183/negative/01/data/unit-test-coreid-CG0318-negative.xlsx",
+      "kind": "workbook",
+      "effect": "assembly",
+      "reason": "The Datasets sheet declares a sheet that is not present in the workbook, so the input cannot be assembled. Upstream execution covers only the sheets actually present; the phantom declarations are confirmed authoring mistakes and are deleted.",
+      "edits": [
+        {
+          "sheet": "Datasets",
+          "row": 4,
+          "before": {
+            "A": "dm.xpt",
+            "B": "Demographics"
+          },
+          "after": null
+        },
+        {
+          "sheet": "Datasets",
+          "row": 5,
+          "before": {
+            "A": "ae.xpt",
+            "B": "Adverse Events"
+          },
+          "after": null
+        }
+      ]
+    },
+    {
+      "path": "CORE-000183/positive/01/data/unit-test-coreid-CG0318-positive.xlsx",
+      "replacement": "files/CORE-000183/positive/01/data/unit-test-coreid-CG0318-positive.xlsx",
+      "kind": "workbook",
+      "effect": "assembly",
+      "reason": "The Datasets sheet declares a sheet that is not present in the workbook, so the input cannot be assembled. Upstream execution covers only the sheets actually present; the phantom declarations are confirmed authoring mistakes and are deleted.",
+      "edits": [
+        {
+          "sheet": "Datasets",
+          "row": 5,
+          "before": {
+            "A": "dm.xpt",
+            "B": "Demographics"
+          },
+          "after": null
+        },
+        {
+          "sheet": "Datasets",
+          "row": 6,
+          "before": {
+            "A": "ae.xpt",
+            "B": "Adverse Events"
+          },
+          "after": null
+        }
+      ]
+    },
+    {
+      "path": "CORE-000183/positive/02/data/unit-test-coreid-CG0318-positive.xlsx",
+      "replacement": "files/CORE-000183/positive/02/data/unit-test-coreid-CG0318-positive.xlsx",
+      "kind": "workbook",
+      "effect": "assembly",
+      "reason": "The Datasets sheet declares a sheet that is not present in the workbook, so the input cannot be assembled. Upstream execution covers only the sheets actually present; the phantom declarations are confirmed authoring mistakes and are deleted.",
+      "edits": [
+        {
+          "sheet": "Datasets",
+          "row": 4,
+          "before": {
+            "A": "dm.xpt",
+            "B": "Demographics"
+          },
+          "after": null
+        },
+        {
+          "sheet": "Datasets",
+          "row": 5,
+          "before": {
+            "A": "ae.xpt",
+            "B": "Adverse Events"
+          },
+          "after": null
+        }
+      ]
+    },
+    {
+      "path": "CORE-000239/negative/01/data/unit-test-coreid-CG0148-negative 01.xlsx",
+      "replacement": "files/CORE-000239/negative/01/data/unit-test-coreid-CG0148-negative 01.xlsx",
+      "kind": "workbook",
+      "effect": "annotation",
+      "reason": "The minimum EXSTDTC for CDISC001 is 2012-11-30 (ex.xpt sheet row 5). The original annotation repeats the comparison operand DM.RFXSTDTC.",
+      "edits": [
+        {
+          "cell": "F3",
+          "before": "2012-11-29",
+          "after": "2012-11-30"
+        }
+      ]
+    },
+    {
+      "path": "CORE-000269/positive/01/data/unit-test-coreid-CG0031-positive.xlsx",
+      "replacement": "files/CORE-000269/positive/01/data/unit-test-coreid-CG0031-positive.xlsx",
+      "kind": "workbook",
+      "effect": "assembly",
+      "reason": "The Datasets sheet declares a sheet that is not present in the workbook, so the input cannot be assembled. Upstream execution covers only the sheets actually present; the phantom declarations are confirmed authoring mistakes and are deleted.",
+      "edits": [
+        {
+          "sheet": "Datasets",
+          "row": 2,
+          "before": {
+            "A": "lb.xpt",
+            "B": "Labotory Results"
+          },
+          "after": null
+        },
+        {
+          "sheet": "Datasets",
+          "row": 3,
+          "before": {
+            "A": "oe.xpt",
+            "B": "Ophthalmic Examinations"
+          },
+          "after": null
+        },
+        {
+          "sheet": "Datasets",
+          "row": 6,
+          "before": {
+            "A": "vs.xpt",
+            "B": "Vital Signs"
+          },
+          "after": null
+        }
+      ]
+    },
+    {
+      "path": "CORE-000305/negative/01/data/unit-test-coreid-FB4005-negative.xlsx",
+      "remove": true,
+      "kind": "workbook",
+      "effect": "assembly",
+      "reason": "The case directory holds two workbooks, unit-test-coreid-FB4005-negative.xlsx and unit-test-coreid-FB4005-negative_01.xlsx, whose bytes differ but whose sheets parse identically in the pinned upstream revision. This file is removed from the effective case; unit-test-coreid-FB4005-negative_01.xlsx is retained."
+    },
+    {
+      "path": "CORE-000553/negative/01/data/unit-test-coreid-CG0222-negative 1.xlsx",
+      "replacement": "files/CORE-000553/negative/01/data/unit-test-coreid-CG0222-negative 1.xlsx",
+      "kind": "workbook",
+      "effect": "assembly",
+      "reason": "The Datasets sheet declares a sheet that is not present in the workbook, so the input cannot be assembled. Upstream execution covers only the sheets actually present; the phantom declarations are confirmed authoring mistakes and are deleted.",
+      "edits": [
+        {
+          "sheet": "Datasets",
+          "row": 3,
+          "before": {
+            "A": "cm.xpt",
+            "B": "Concomitant/Prior Medications"
+          },
+          "after": null
+        }
+      ]
+    },
+    {
+      "path": "CORE-000553/negative/02/data/unit-test-coreid-CG0222-negative 2.xlsx",
+      "replacement": "files/CORE-000553/negative/02/data/unit-test-coreid-CG0222-negative 2.xlsx",
+      "kind": "workbook",
+      "effect": "assembly",
+      "reason": "The Datasets sheet declares a sheet that is not present in the workbook, so the input cannot be assembled. Upstream execution covers only the sheets actually present; the phantom declaration is a confirmed authoring mistake and is deleted. The Validation sheet also points every RFSTDTC note at dm.xpt row 5 (subject 001, 2022-03-20), which belongs to none of the matched subjects. The cm.xpt rows and upstream-recorded study-day values are consistent only with the matched DM rows: CDISC007 row 12 (2013-01-05), CDISC008 row 13 (2014-05-11), and CDISC010 row 15 (2013-09-21). The stale copied annotations are corrected to those rows and values.",
+      "edits": [
+        {
+          "sheet": "Datasets",
+          "row": 2,
+          "before": {
+            "A": "ae.xpt",
+            "B": "Adverse Events"
+          },
+          "after": null
+        },
+        {
+          "cell": "D5",
+          "before": 5,
+          "after": 12
+        },
+        {
+          "cell": "F5",
+          "before": "2022-03-20",
+          "after": "2013-01-05"
+        },
+        {
+          "cell": "D9",
+          "before": 5,
+          "after": 13
+        },
+        {
+          "cell": "F9",
+          "before": "2022-03-20",
+          "after": "2014-05-11"
+        },
+        {
+          "cell": "D13",
+          "before": 5,
+          "after": 15
+        },
+        {
+          "cell": "F13",
+          "before": "2022-03-20",
+          "after": "2013-09-21"
+        }
+      ]
+    },
+    {
+      "path": "CORE-000585/negative/01/data/unit-test-coreid-CG0313-negative_01.xlsx",
+      "replacement": "files/CORE-000585/negative/01/data/unit-test-coreid-CG0313-negative_01.xlsx",
+      "kind": "workbook",
+      "effect": "assembly",
+      "reason": "The Datasets sheet declares a sheet that is not present in the workbook, so the input cannot be assembled. Upstream execution covers only the sheets actually present; the phantom declarations are confirmed authoring mistakes and are deleted.",
+      "edits": [
+        {
+          "sheet": "Datasets",
+          "row": 3,
+          "before": {
+            "A": "ae.xpt",
+            "B": "Adverse Events"
+          },
+          "after": null
+        },
+        {
+          "sheet": "Datasets",
+          "row": 5,
+          "before": {
+            "A": "fa.xpt",
+            "B": "Findings About Events or Interventions"
+          },
+          "after": null
+        }
+      ]
+    },
+    {
+      "path": "CORE-000701/negative/01/data/unit-test-coreid-FB2201-negative_01.xlsx",
+      "replacement": "files/CORE-000701/negative/01/data/unit-test-coreid-FB2201-negative_01.xlsx",
+      "kind": "workbook",
+      "effect": "assembly",
+      "reason": "The Datasets sheet declares a sheet that is not present in the workbook, so the input cannot be assembled. Upstream execution covers only the sheets actually present; the phantom declarations are confirmed authoring mistakes and are deleted.",
+      "edits": [
+        {
+          "sheet": "Datasets",
+          "row": 3,
+          "before": {
+            "A": "mh.xpt",
+            "B": "Medical History"
+          },
+          "after": null
+        },
+        {
+          "sheet": "Datasets",
+          "row": 8,
+          "before": {
+            "A": "pp.xpt",
+            "B": "Pharmacokinetics Parameters"
+          },
+          "after": null
+        }
+      ]
+    },
+    {
+      "path": "CORE-000726/negative/01/data/define.xml",
+      "replacement": "files/CORE-000726/negative/01/data/define.xml",
+      "kind": "define",
+      "effect": "input",
+      "reason": "Remove only the byte-identical second ItemDef; retain its OID and all references",
+      "edits": [
+        {
+          "location": "ItemDef IT.DM.RACE, line 6725",
+          "before": "two identical definitions",
+          "after": "one definition"
+        }
+      ]
+    },
+    {
+      "path": "CORE-000726/negative/02/data/define.xml",
+      "replacement": "files/CORE-000726/negative/02/data/define.xml",
+      "kind": "define",
+      "effect": "input",
+      "reason": "Remove only the byte-identical second ItemDef; retain its OID and all references",
+      "edits": [
+        {
+          "location": "ItemDef IT.DM.RACE, line 6725",
+          "before": "two identical definitions",
+          "after": "one definition"
+        }
+      ]
+    },
+    {
+      "path": "CORE-000726/positive/01/data/define.xml",
+      "replacement": "files/CORE-000726/positive/01/data/define.xml",
+      "kind": "define",
+      "effect": "input",
+      "reason": "Remove only the byte-identical second ItemDef; retain its OID and all references",
+      "edits": [
+        {
+          "location": "ItemDef IT.DM.RACE, line 6725",
+          "before": "two identical definitions",
+          "after": "one definition"
+        }
+      ]
+    },
+    {
+      "path": "CORE-000737/negative/01/data/CORE-000737-negative-01.xlsx",
+      "replacement": "files/CORE-000737/negative/01/data/CORE-000737-negative-01.xlsx",
+      "kind": "workbook",
+      "effect": "input",
+      "reason": "Pinned upstream Excel conversion passes a missing Char cell as empty text. Rows 32 (SDTMVER) and 33 (SDTIGVER) have no G (TSVAL) cell in the original; the corrected workbook inserts cells that parse as empty text.",
+      "edits": [
+        {
+          "sheet": "ts.xpt",
+          "cell": "G32",
+          "before": null,
+          "after": ""
+        },
+        {
+          "sheet": "ts.xpt",
+          "cell": "G33",
+          "before": null,
+          "after": ""
+        }
+      ]
+    },
+    {
+      "path": "CORE-000737/negative/03/data/CORE-000737-negative-03.xlsx",
+      "replacement": "files/CORE-000737/negative/03/data/CORE-000737-negative-03.xlsx",
+      "kind": "workbook",
+      "effect": "input",
+      "reason": "Pinned upstream Excel conversion passes a missing Char cell as empty text. Row 41 (TITLE) has no G (TSVAL) cell in the original; the corrected workbook inserts a cell that parses as empty text.",
+      "edits": [
+        {
+          "sheet": "ts.xpt",
+          "cell": "G41",
+          "before": null,
+          "after": ""
+        }
+      ]
+    },
+    {
+      "path": "CORE-000846/CG0531.126495f2-08b5-4d3e-a1df-320cccd80582.yml",
+      "replacement": "files/CORE-000846/CG0531.126495f2-08b5-4d3e-a1df-320cccd80582.yml",
+      "kind": "rule",
+      "effect": "rule",
+      "reason": "The pinned CDISC record_count documentation uses QNAM: RACE& to count RACE-prefixed qualifiers; approved for regression fixtures only.",
+      "edits": [
+        {
+          "line": 57,
+          "location": "Operations[0].filter.QNAM",
+          "before": "RACE%",
+          "after": "RACE&"
+        }
+      ],
+      "source": "https://github.com/cdisc-org/cdisc-rules-engine/blob/42028faf090c59bfdfba974779f64be2448bf5bb/resources/schema/rule/Operations.md#record_count"
+    },
+    {
+      "path": "CORE-000853/negative/01/data/unit-test-coreid-FB1602-negative.xlsx",
+      "replacement": "files/CORE-000853/negative/01/data/unit-test-coreid-FB1602-negative.xlsx",
+      "kind": "workbook",
+      "effect": "assembly",
+      "reason": "The Datasets sheet declares a sheet that is not present in the workbook, so the input cannot be assembled. Upstream execution covers only the sheets actually present; the phantom declarations are confirmed authoring mistakes and are deleted.",
+      "edits": [
+        {
+          "sheet": "Datasets",
+          "row": 3,
+          "before": {
+            "A": "ce.xpt",
+            "B": "Clinical Events"
+          },
+          "after": null
+        },
+        {
+          "sheet": "Datasets",
+          "row": 5,
+          "before": {
+            "A": "fa.xpt",
+            "B": "Findings About"
+          },
+          "after": null
+        },
+        {
+          "sheet": "Datasets",
+          "row": 6,
+          "before": {
+            "A": "se.xpt",
+            "B": "Subject Elements"
+          },
+          "after": null
+        },
+        {
+          "sheet": "Datasets",
+          "row": 7,
+          "before": {
+            "A": "sv.xpt",
+            "B": "Subject Visits"
+          },
+          "after": null
+        },
+        {
+          "sheet": "Datasets",
+          "row": 8,
+          "before": {
+            "A": "sm.xpt",
+            "B": "Subject Disease Milestones"
+          },
+          "after": null
+        }
+      ]
+    },
+    {
+      "path": "CORE-001080/negative/01/data/unit-test-coreid-CG0288-negative 1.xlsx",
+      "replacement": "files/CORE-001080/negative/01/data/unit-test-coreid-CG0288-negative 1.xlsx",
+      "kind": "workbook",
+      "effect": "input",
+      "reason": "The Excel guide requires CT packages from the row-specific CT reference; TSVCDREF CDISC/CDISC CT and TSVCDVER specify this SDTM CT release. The original Library sheet declares only sdtmig 3-3.",
+      "edits": [
+        {
+          "sheet": "Library",
+          "row": 3,
+          "before": null,
+          "after": {
+            "A": "sdtmct",
+            "B": "2025-03-28"
+          }
+        },
+        {
+          "sheet": "Library",
+          "row": 4,
+          "before": null,
+          "after": {
+            "A": "sdtmct",
+            "B": "2024-09-27"
+          }
+        }
+      ]
+    },
+    {
+      "path": "CORE-002051/negative/01/data/CORE-002051-negative-01.xlsx",
+      "replacement": "files/CORE-002051/negative/01/data/CORE-002051-negative-01.xlsx",
+      "kind": "workbook",
+      "effect": "input",
+      "reason": "FDATCHSP rows specify this release in TSVCDVER and the rule requires SDTM codelist C160926. The original Library sheet declares only sdtmig 3-4.",
+      "edits": [
+        {
+          "sheet": "Library",
+          "row": 3,
+          "before": null,
+          "after": {
+            "A": "sdtmct",
+            "B": "2025-03-28"
+          }
+        }
+      ]
+    },
+    {
+      "path": "CORE-002051/positive/01/data/CORE-002051-positive-01.xlsx",
+      "replacement": "files/CORE-002051/positive/01/data/CORE-002051-positive-01.xlsx",
+      "kind": "workbook",
+      "effect": "input",
+      "reason": "FDATCHSP rows specify this release in TSVCDVER and the rule requires SDTM codelist C160926. The original Library sheet declares only sdtmig 3-4.",
+      "edits": [
+        {
+          "sheet": "Library",
+          "row": 3,
+          "before": null,
+          "after": {
+            "A": "sdtmct",
+            "B": "2025-03-28"
+          }
+        }
+      ]
+    },
+    {
+      "path": "CORE-002077/positive/02/data/CORE-002077-positive-02.xlsx",
+      "replacement": "files/CORE-002077/positive/02/data/CORE-002077-positive-02.xlsx",
+      "kind": "workbook",
+      "effect": "assembly",
+      "reason": "The Datasets sheet declares a sheet that is not present in the workbook, so the input cannot be assembled. Upstream execution covers only the sheets actually present; the phantom declarations are confirmed authoring mistakes and are deleted.",
+      "edits": [
+        {
+          "sheet": "Datasets",
+          "row": 3,
+          "before": {
+            "A": "mh.xpt",
+            "B": "Medical History"
+          },
+          "after": null
+        },
+        {
+          "sheet": "Datasets",
+          "row": 4,
+          "before": {
+            "A": "lb.xpt",
+            "B": "Laboratory Test Results"
+          },
+          "after": null
+        }
+      ]
+    },
+    {
+      "path": "CORE-002088/negative/01/data/CORE-002088-negative-01.xlsx",
+      "replacement": "files/CORE-002088/negative/01/data/CORE-002088-negative-01.xlsx",
+      "kind": "workbook",
+      "effect": "assembly",
+      "reason": "The Datasets sheet declares a sheet that is not present in the workbook, so the input cannot be assembled. Upstream execution covers only the sheets actually present; the phantom declarations are confirmed authoring mistakes and are deleted.",
+      "edits": [
+        {
+          "sheet": "Datasets",
+          "row": 4,
+          "before": {
+            "A": "lb.xpt",
+            "B": "Laboratory Test Results"
+          },
+          "after": null
+        }
+      ]
+    },
+    {
+      "path": "CORE-002093/negative/01/data/define.xml",
+      "replacement": "files/CORE-002093/negative/01/data/define.xml",
+      "kind": "define",
+      "effect": "input",
+      "reason": "Remove only the byte-identical second ItemDef; retain its OID and all references",
+      "edits": [
+        {
+          "location": "ItemDef IT.DM.RACE, line 6725",
+          "before": "two identical definitions",
+          "after": "one definition"
+        }
+      ]
+    },
+    {
+      "path": "CORE-002093/positive/01/data/define.xml",
+      "replacement": "files/CORE-002093/positive/01/data/define.xml",
+      "kind": "define",
+      "effect": "input",
+      "reason": "Remove only the byte-identical second ItemDef; retain its OID and all references",
+      "edits": [
+        {
+          "location": "ItemDef IT.DM.RACE, line 6725",
+          "before": "two identical definitions",
+          "after": "one definition"
+        }
+      ]
+    },
+    {
+      "path": "CORE-002101/negative/01/data/CORE-002101-negative-01.xlsx",
+      "replacement": "files/CORE-002101/negative/01/data/CORE-002101-negative-01.xlsx",
+      "kind": "workbook",
+      "effect": "annotation",
+      "reason": "ARM output is projected from the DM join partner, but the original annotation claims [ABSENT] on ae.xpt. Upstream's own results.json carries the real DM values (row 4: Drug A, row 9: Drug B) and the Rust engine and the independent evaluation agree exactly. Following the established convention of strict-matching join cases (CORE-000370, CORE-000784, CORE-002090), right-table outputs are annotated on the right sheet at the partner row with the actual value: group 1 joins dm.xpt row 5 (SUBJ001), group 2 joins dm.xpt row 6 (SUBJ002).",
+      "edits": [
+        {
+          "cell": "B4",
+          "before": "ae.xpt",
+          "after": "dm.xpt"
+        },
+        {
+          "cell": "D4",
+          "before": 8,
+          "after": 5
+        },
+        {
+          "cell": "F4",
+          "before": "[ABSENT]",
+          "after": "Drug A"
+        },
+        {
+          "cell": "B7",
+          "before": "ae.xpt",
+          "after": "dm.xpt"
+        },
+        {
+          "cell": "D7",
+          "before": 13,
+          "after": 6
+        },
+        {
+          "cell": "F7",
+          "before": "[ABSENT]",
+          "after": "Drug B"
+        }
+      ]
+    },
+    {
+      "path": "CORE-002101/negative/02/data/CORE-002101-negative-02.xlsx",
+      "replacement": "files/CORE-002101/negative/02/data/CORE-002101-negative-02.xlsx",
+      "kind": "workbook",
+      "effect": "annotation",
+      "reason": "SUBJ003 has no DM row, so the LEFT join misses and the ARM output is genuinely null, as upstream's own results.json records. [ABSENT] is the wrong marker: the output variable is resolved but missing, and upstream convention (CORE-000370) annotates missing output values with an empty Error value cell. There is no DM partner row to point at, so the sheet/row reference stays on the annotated record and only the value marker is corrected.",
+      "edits": [
+        {
+          "cell": "F4",
+          "before": "[ABSENT]",
+          "after": null
+        }
+      ]
+    },
+    {
+      "path": "CORE-002101/negative/03/data/CORE-002101-negative-03.xlsx",
+      "replacement": "files/CORE-002101/negative/03/data/CORE-002101-negative-03.xlsx",
+      "kind": "workbook",
+      "effect": "annotation",
+      "reason": "ARM output is projected from the DM join partner, but the original annotation claims [ABSENT] on ae.xpt. Upstream's own results.json carries Drug A for all three findings and the Rust engine and the independent evaluation agree exactly. All violations are SUBJ001, whose DM row is dm.xpt row 5. Row 4 already carried row number 5, so only its sheet and value change.",
+      "edits": [
+        {
+          "cell": "B4",
+          "before": "ae.xpt",
+          "after": "dm.xpt"
+        },
+        {
+          "cell": "F4",
+          "before": "[ABSENT]",
+          "after": "Drug A"
+        },
+        {
+          "cell": "B7",
+          "before": "ae.xpt",
+          "after": "dm.xpt"
+        },
+        {
+          "cell": "D7",
+          "before": 6,
+          "after": 5
+        },
+        {
+          "cell": "F7",
+          "before": "[ABSENT]",
+          "after": "Drug A"
+        },
+        {
+          "cell": "B10",
+          "before": "ae.xpt",
+          "after": "dm.xpt"
+        },
+        {
+          "cell": "D10",
+          "before": 7,
+          "after": 5
+        },
+        {
+          "cell": "F10",
+          "before": "[ABSENT]",
+          "after": "Drug A"
+        }
+      ]
+    },
+    {
+      "path": "CORE-002101/negative/04/data/CORE-002101-negative-04.xlsx",
+      "replacement": "files/CORE-002101/negative/04/data/CORE-002101-negative-04.xlsx",
+      "kind": "workbook",
+      "effect": "annotation",
+      "reason": "ARM output is projected from the DM join partner, but the original annotation claims [ABSENT] on ae.xpt. Upstream's own results.json carries Drug A for all four findings and the Rust engine and the independent evaluation agree exactly. All violations are SUBJ005, whose DM row is dm.xpt row 9. Row 4 already carried row number 9, so only its sheet and value change.",
+      "edits": [
+        {
+          "cell": "B4",
+          "before": "ae.xpt",
+          "after": "dm.xpt"
+        },
+        {
+          "cell": "F4",
+          "before": "[ABSENT]",
+          "after": "Drug A"
+        },
+        {
+          "cell": "B7",
+          "before": "ae.xpt",
+          "after": "dm.xpt"
+        },
+        {
+          "cell": "D7",
+          "before": 15,
+          "after": 9
+        },
+        {
+          "cell": "F7",
+          "before": "[ABSENT]",
+          "after": "Drug A"
+        },
+        {
+          "cell": "B10",
+          "before": "ae.xpt",
+          "after": "dm.xpt"
+        },
+        {
+          "cell": "D10",
+          "before": 21,
+          "after": 9
+        },
+        {
+          "cell": "F10",
+          "before": "[ABSENT]",
+          "after": "Drug A"
+        },
+        {
+          "cell": "B13",
+          "before": "ae.xpt",
+          "after": "dm.xpt"
+        },
+        {
+          "cell": "D13",
+          "before": 27,
+          "after": 9
+        },
+        {
+          "cell": "F13",
+          "before": "[ABSENT]",
+          "after": "Drug A"
+        }
+      ]
+    },
+    {
+      "path": "CORE-002105/negative/01/data/CORE-002105-negative-01.xlsx",
+      "replacement": "files/CORE-002105/negative/01/data/CORE-002105-negative-01.xlsx",
+      "kind": "workbook",
+      "effect": "assembly",
+      "reason": "The Datasets sheet declares a sheet that is not present in the workbook, so the input cannot be assembled. Upstream execution covers only the sheets actually present; the phantom declarations are confirmed authoring mistakes and are deleted.",
+      "edits": [
+        {
+          "sheet": "Datasets",
+          "row": 4,
+          "before": {
+            "A": "relrec.xpt",
+            "B": "RelatedRecords"
+          },
+          "after": null
+        }
+      ]
+    },
+    {
+      "path": "CORE-002105/positive/01/data/CORE-002105-positive-01.xlsx",
+      "replacement": "files/CORE-002105/positive/01/data/CORE-002105-positive-01.xlsx",
+      "kind": "workbook",
+      "effect": "assembly",
+      "reason": "The Datasets sheet declares a sheet that is not present in the workbook, so the input cannot be assembled. Upstream execution covers only the sheets actually present; the phantom declarations are confirmed authoring mistakes and are deleted.",
+      "edits": [
+        {
+          "sheet": "Datasets",
+          "row": 4,
+          "before": {
+            "A": "relrec.xpt",
+            "B": "RelatedRecords"
+          },
+          "after": null
+        }
+      ]
+    },
+    {
+      "path": "CORE-002117/positive/01/data/CORE-002117-positive-01.xlsx",
+      "replacement": "files/CORE-002117/positive/01/data/CORE-002117-positive-01.xlsx",
+      "kind": "workbook",
+      "effect": "input",
+      "reason": "Confirmed fixture typo: the sibling cases specify SDTM CT 2024-09-27.",
+      "edits": [
+        {
+          "sheet": "Library",
+          "cell": "B3",
+          "before": "204-09-27",
+          "after": "2024-09-27"
+        }
+      ]
+    },
+    {
+      "path": "CORE-002123/negative/02/data/CORE-002123-negative-02.xlsx",
+      "replacement": "files/CORE-002123/negative/02/data/CORE-002123-negative-02.xlsx",
+      "kind": "workbook",
+      "effect": "input",
+      "reason": "The supplied Define-XML links the affected codelists to STD.2 (SDTM CT 2026-09-25). The original Library sheet declares only sdtmig 3-4.",
+      "edits": [
+        {
+          "sheet": "Library",
+          "row": 3,
+          "before": null,
+          "after": {
+            "A": "sdtmct",
+            "B": "2026-09-25"
+          }
+        }
+      ]
+    },
+    {
+      "path": "CORE-002124/negative/01/data/define.xml",
+      "replacement": "files/CORE-002124/negative/01/data/define.xml",
+      "kind": "define",
+      "effect": "input",
+      "reason": "Remove only the byte-identical second ItemDef; retain its OID and all references",
+      "edits": [
+        {
+          "location": "ItemDef IT.DM.RACE, line 6732",
+          "before": "two identical definitions",
+          "after": "one definition"
+        }
+      ]
+    },
+    {
+      "path": "CORE-002124/positive/01/data/define.xml",
+      "replacement": "files/CORE-002124/positive/01/data/define.xml",
+      "kind": "define",
+      "effect": "input",
+      "reason": "Remove only the byte-identical second ItemDef; retain its OID and all references",
+      "edits": [
+        {
+          "location": "ItemDef IT.DM.RACE, line 6732",
+          "before": "two identical definitions",
+          "after": "one definition"
+        }
+      ]
+    },
+    {
+      "path": "CORE-002124/positive/02/data/define.xml",
+      "replacement": "files/CORE-002124/positive/02/data/define.xml",
+      "kind": "define",
+      "effect": "input",
+      "reason": "Remove only the byte-identical second ItemDef; retain its OID and all references",
+      "edits": [
+        {
+          "location": "ItemDef IT.DM.RACE, line 6732",
+          "before": "two identical definitions",
+          "after": "one definition"
+        }
+      ]
+    },
+    {
+      "path": "CORE-002125/negative/01/data/define.xml",
+      "replacement": "files/CORE-002125/negative/01/data/define.xml",
+      "kind": "define",
+      "effect": "input",
+      "reason": "Remove only the byte-identical second ItemDef; retain its OID and all references",
+      "edits": [
+        {
+          "location": "ItemDef IT.DM.RACE, line 6732",
+          "before": "two identical definitions",
+          "after": "one definition"
+        }
+      ]
+    },
+    {
+      "path": "CORE-002125/positive/01/data/define.xml",
+      "replacement": "files/CORE-002125/positive/01/data/define.xml",
+      "kind": "define",
+      "effect": "input",
+      "reason": "Remove only the byte-identical second ItemDef; retain its OID and all references",
+      "edits": [
+        {
+          "location": "ItemDef IT.DM.RACE, line 6732",
+          "before": "two identical definitions",
+          "after": "one definition"
+        }
+      ]
+    },
+    {
+      "path": "CORE-002125/positive/02/data/define.xml",
+      "replacement": "files/CORE-002125/positive/02/data/define.xml",
+      "kind": "define",
+      "effect": "input",
+      "reason": "Remove only the byte-identical second ItemDef; retain its OID and all references",
+      "edits": [
+        {
+          "location": "ItemDef IT.DM.RACE, line 6732",
+          "before": "two identical definitions",
+          "after": "one definition"
+        }
+      ]
+    },
+    {
+      "path": "CORE-002126/negative/01/data/define.xml",
+      "replacement": "files/CORE-002126/negative/01/data/define.xml",
+      "kind": "define",
+      "effect": "input",
+      "reason": "Remove only the byte-identical second ItemDef; retain its OID and all references",
+      "edits": [
+        {
+          "location": "ItemDef IT.DM.RACE, line 6765",
+          "before": "two identical definitions",
+          "after": "one definition"
+        }
+      ]
+    },
+    {
+      "path": "CORE-002126/positive/01/data/define.xml",
+      "replacement": "files/CORE-002126/positive/01/data/define.xml",
+      "kind": "define",
+      "effect": "input",
+      "reason": "Remove only the byte-identical second ItemDef; retain its OID and all references",
+      "edits": [
+        {
+          "location": "ItemDef IT.DM.RACE, line 6765",
+          "before": "two identical definitions",
+          "after": "one definition"
+        }
+      ]
+    },
+    {
+      "path": "CORE-002126/positive/02/data/define.xml",
+      "replacement": "files/CORE-002126/positive/02/data/define.xml",
+      "kind": "define",
+      "effect": "input",
+      "reason": "Remove only the byte-identical second ItemDef; retain its OID and all references",
+      "edits": [
+        {
+          "location": "ItemDef IT.DM.RACE, line 6765",
+          "before": "two identical definitions",
+          "after": "one definition"
+        }
+      ]
+    },
+    {
+      "path": "CORE-002126/positive/03/data/define.xml",
+      "replacement": "files/CORE-002126/positive/03/data/define.xml",
+      "kind": "define",
+      "effect": "input",
+      "reason": "Remove only the byte-identical second ItemDef; retain its OID and all references",
+      "edits": [
+        {
+          "location": "ItemDef IT.DM.RACE, line 6765",
+          "before": "two identical definitions",
+          "after": "one definition"
+        }
+      ]
+    },
+    {
+      "path": "CORE-002127/negative/01/data/define.xml",
+      "replacement": "files/CORE-002127/negative/01/data/define.xml",
+      "kind": "define",
+      "effect": "input",
+      "reason": "Remove only the byte-identical second ItemDef; retain its OID and all references",
+      "edits": [
+        {
+          "location": "ItemDef IT.DM.RACE, line 6765",
+          "before": "two identical definitions",
+          "after": "one definition"
+        }
+      ]
+    },
+    {
+      "path": "CORE-002127/positive/01/data/define.xml",
+      "replacement": "files/CORE-002127/positive/01/data/define.xml",
+      "kind": "define",
+      "effect": "input",
+      "reason": "Remove only the byte-identical second ItemDef; retain its OID and all references",
+      "edits": [
+        {
+          "location": "ItemDef IT.DM.RACE, line 6765",
+          "before": "two identical definitions",
+          "after": "one definition"
+        }
+      ]
+    },
+    {
+      "path": "CORE-002127/positive/02/data/define.xml",
+      "replacement": "files/CORE-002127/positive/02/data/define.xml",
+      "kind": "define",
+      "effect": "input",
+      "reason": "Remove only the byte-identical second ItemDef; retain its OID and all references",
+      "edits": [
+        {
+          "location": "ItemDef IT.DM.RACE, line 6765",
+          "before": "two identical definitions",
+          "after": "one definition"
+        }
+      ]
+    },
+    {
+      "path": "CORE-002127/positive/03/data/define.xml",
+      "replacement": "files/CORE-002127/positive/03/data/define.xml",
+      "kind": "define",
+      "effect": "input",
+      "reason": "Remove only the byte-identical second ItemDef; retain its OID and all references",
+      "edits": [
+        {
+          "location": "ItemDef IT.DM.RACE, line 6765",
+          "before": "two identical definitions",
+          "after": "one definition"
+        }
+      ]
+    },
+    {
+      "path": "CORE-000785/negative/01/data/unit-test-coreid-CG0429-negative.xlsx",
+      "replacement": "files/CORE-000785/negative/01/data/unit-test-coreid-CG0429-negative.xlsx",
+      "kind": "workbook",
+      "effect": "assembly",
+      "reason": "The Library sheet header cell A1 contains the stray text E instead of Product, so library metadata cannot be assembled as the intended product/version table. The header is corrected without changing any data or annotation cells.",
+      "edits": [
+        {
+          "sheet": "Library",
+          "cell": "A1",
+          "before": "E",
+          "after": "Product"
+        }
+      ]
+    },
+    {
+      "path": "CORE-000372/negative/01/data/unit-test-coreid-CG0269-negative.xlsx",
+      "replacement": "files/CORE-000372/negative/01/data/unit-test-coreid-CG0269-negative.xlsx",
+      "kind": "workbook",
+      "effect": "assembly",
+      "reason": "The Library sheet declares both SDTMIG 3-2 and a duplicate second SDTMIG row for 3-3. The later duplicate is an authoring mistake; removing it leaves the single intended SDTMIG 3-2 library selection.",
+      "edits": [
+        {
+          "sheet": "Library",
+          "row": 3,
+          "before": {
+            "A": "sdtmig",
+            "B": "3-3"
+          },
+          "after": null
+        }
+      ]
+    },
+    {
+      "path": "CORE-000372/positive/01/data/unit-test-coreid-CG0269-positive.xlsx",
+      "replacement": "files/CORE-000372/positive/01/data/unit-test-coreid-CG0269-positive.xlsx",
+      "kind": "workbook",
+      "effect": "assembly",
+      "reason": "The Library sheet declares both SDTMIG 3-2 and a duplicate second SDTMIG row for 3-3. The later duplicate is an authoring mistake; removing it leaves the single intended SDTMIG 3-2 library selection.",
+      "edits": [
+        {
+          "sheet": "Library",
+          "row": 3,
+          "before": {
+            "A": "sdtmig",
+            "B": "3-3"
+          },
+          "after": null
+        }
+      ]
+    },
+    {
+      "path": "CORE-000373/negative/01/data/unit-test-coreid-CG0271-negative.xlsx",
+      "replacement": "files/CORE-000373/negative/01/data/unit-test-coreid-CG0271-negative.xlsx",
+      "kind": "workbook",
+      "effect": "assembly",
+      "reason": "The Library sheet declares both SDTMIG 3-2 and a duplicate second SDTMIG row for 3-3. The later duplicate is an authoring mistake; removing it leaves the single intended SDTMIG 3-2 library selection.",
+      "edits": [
+        {
+          "sheet": "Library",
+          "row": 3,
+          "before": {
+            "A": "sdtmig",
+            "B": "3-3"
+          },
+          "after": null
+        }
+      ]
+    },
+    {
+      "path": "CORE-000373/positive/01/data/unit-test-coreid-CG0271-positive.xlsx",
+      "replacement": "files/CORE-000373/positive/01/data/unit-test-coreid-CG0271-positive.xlsx",
+      "kind": "workbook",
+      "effect": "assembly",
+      "reason": "The Library sheet declares both SDTMIG 3-2 and a duplicate second SDTMIG row for 3-3. The later duplicate is an authoring mistake; removing it leaves the single intended SDTMIG 3-2 library selection.",
+      "edits": [
+        {
+          "sheet": "Library",
+          "row": 3,
+          "before": {
+            "A": "sdtmig",
+            "B": "3-3"
+          },
+          "after": null
+        }
+      ]
+    },
+    {
+      "path": "CORE-000235/CG0367.94a625d4-c298-44c4-8ac4-dd26f24a319c.yml",
+      "replacement": "files/CORE-000235/CG0367.94a625d4-c298-44c4-8ac4-dd26f24a319c.yml",
+      "kind": "rule",
+      "effect": "rule",
+      "reason": "The guard checks whether the submitted study domains contain PO, but the operation source and rule description both use the POOLDEF dataset. The literal is corrected to POOLDEF for regression fixtures only.",
+      "edits": [
+        {
+          "line": 66,
+          "location": "Check.all[1].any[0].value",
+          "before": "PO",
+          "after": "POOLDEF"
+        }
+      ]
+    },
+    {
+      "path": "CORE-002023/negative/01/data/define.xml",
+      "replacement": "files/CORE-002023/negative/01/data/define.xml",
+      "kind": "define",
+      "effect": "input",
+      "reason": "The CE ItemGroupDef references the four structural variables STUDYID, DOMAIN, USUBJID, and CESEQ, but their ItemDef definitions were omitted. Restore only those definitions using the same structure as the corresponding definitions elsewhere in the same define.xml.",
+      "edits": [
+        {
+          "location": "ItemGroupDef IG.CE trailing structural ItemRefs",
+          "before": "ItemDefs IT.CE.STUDYID, IT.CE.DOMAIN, IT.CE.USUBJID, IT.CE.CESEQ absent",
+          "after": "the four referenced ItemDefs present"
+        }
+      ]
+    },
+    {
+      "path": "CORE-002023/positive/01/data/define.xml",
+      "replacement": "files/CORE-002023/positive/01/data/define.xml",
+      "kind": "define",
+      "effect": "input",
+      "reason": "The CE ItemGroupDef references the four structural variables STUDYID, DOMAIN, USUBJID, and CESEQ, but their ItemDef definitions were omitted. Restore only those definitions using the same structure as the corresponding definitions elsewhere in the same define.xml.",
+      "edits": [
+        {
+          "location": "ItemGroupDef IG.CE trailing structural ItemRefs",
+          "before": "ItemDefs IT.CE.STUDYID, IT.CE.DOMAIN, IT.CE.USUBJID, IT.CE.CESEQ absent",
+          "after": "the four referenced ItemDefs present"
+        }
+      ]
+    },
+    {
+      "path": "CORE-002023/positive/02/data/define.xml",
+      "replacement": "files/CORE-002023/positive/02/data/define.xml",
+      "kind": "define",
+      "effect": "input",
+      "reason": "The CE ItemGroupDef references the four structural variables STUDYID, DOMAIN, USUBJID, and CESEQ, but their ItemDef definitions were omitted. Restore only those definitions using the same structure as the corresponding definitions elsewhere in the same define.xml.",
+      "edits": [
+        {
+          "location": "ItemGroupDef IG.CE trailing structural ItemRefs",
+          "before": "ItemDefs IT.CE.STUDYID, IT.CE.DOMAIN, IT.CE.USUBJID, IT.CE.CESEQ absent",
+          "after": "the four referenced ItemDefs present"
+        }
+      ]
+    },
+    {
+      "path": "CORE-002025/negative/01/data/define.xml",
+      "replacement": "files/CORE-002025/negative/01/data/define.xml",
+      "kind": "define",
+      "effect": "input",
+      "reason": "The EG ItemGroupDef references the four structural variables STUDYID, DOMAIN, USUBJID, and EGSEQ, but their ItemDef definitions were omitted. Restore only those definitions using the same structure as the corresponding definitions elsewhere in the same define.xml.",
+      "edits": [
+        {
+          "location": "ItemGroupDef IG.EG trailing structural ItemRefs",
+          "before": "ItemDefs IT.EG.STUDYID, IT.EG.DOMAIN, IT.EG.USUBJID, IT.EG.EGSEQ absent",
+          "after": "the four referenced ItemDefs present"
+        }
+      ]
+    },
+    {
+      "path": "CORE-002025/positive/01/data/define.xml",
+      "replacement": "files/CORE-002025/positive/01/data/define.xml",
+      "kind": "define",
+      "effect": "input",
+      "reason": "The EG ItemGroupDef references the four structural variables STUDYID, DOMAIN, USUBJID, and EGSEQ, but their ItemDef definitions were omitted. Restore only those definitions using the same structure as the corresponding definitions elsewhere in the same define.xml.",
+      "edits": [
+        {
+          "location": "ItemGroupDef IG.EG trailing structural ItemRefs",
+          "before": "ItemDefs IT.EG.STUDYID, IT.EG.DOMAIN, IT.EG.USUBJID, IT.EG.EGSEQ absent",
+          "after": "the four referenced ItemDefs present"
+        }
+      ]
+    },
+    {
+      "path": "CORE-002025/positive/02/data/define.xml",
+      "replacement": "files/CORE-002025/positive/02/data/define.xml",
+      "kind": "define",
+      "effect": "input",
+      "reason": "The EG ItemGroupDef references the four structural variables STUDYID, DOMAIN, USUBJID, and EGSEQ, but their ItemDef definitions were omitted. Restore only those definitions using the same structure as the corresponding definitions elsewhere in the same define.xml.",
+      "edits": [
+        {
+          "location": "ItemGroupDef IG.EG trailing structural ItemRefs",
+          "before": "ItemDefs IT.EG.STUDYID, IT.EG.DOMAIN, IT.EG.USUBJID, IT.EG.EGSEQ absent",
+          "after": "the four referenced ItemDefs present"
+        }
+      ]
+    },
+    {
+      "path": "CORE-002027/negative/01/data/define.xml",
+      "replacement": "files/CORE-002027/negative/01/data/define.xml",
+      "kind": "define",
+      "effect": "input",
+      "reason": "The PC ItemGroupDef references the four structural variables STUDYID, DOMAIN, USUBJID, and PCSEQ, but their ItemDef definitions were omitted. Restore only those definitions using the same structure as the corresponding definitions elsewhere in the same define.xml.",
+      "edits": [
+        {
+          "location": "ItemGroupDef IG.PC trailing structural ItemRefs",
+          "before": "ItemDefs IT.PC.STUDYID, IT.PC.DOMAIN, IT.PC.USUBJID, IT.PC.PCSEQ absent",
+          "after": "the four referenced ItemDefs present"
+        }
+      ]
+    },
+    {
+      "path": "CORE-002027/positive/01/data/define.xml",
+      "replacement": "files/CORE-002027/positive/01/data/define.xml",
+      "kind": "define",
+      "effect": "input",
+      "reason": "The PC ItemGroupDef references the four structural variables STUDYID, DOMAIN, USUBJID, and PCSEQ, but their ItemDef definitions were omitted. Restore only those definitions using the same structure as the corresponding definitions elsewhere in the same define.xml.",
+      "edits": [
+        {
+          "location": "ItemGroupDef IG.PC trailing structural ItemRefs",
+          "before": "ItemDefs IT.PC.STUDYID, IT.PC.DOMAIN, IT.PC.USUBJID, IT.PC.PCSEQ absent",
+          "after": "the four referenced ItemDefs present"
+        }
+      ]
+    },
+    {
+      "path": "CORE-002027/positive/02/data/define.xml",
+      "replacement": "files/CORE-002027/positive/02/data/define.xml",
+      "kind": "define",
+      "effect": "input",
+      "reason": "The PC ItemGroupDef references the four structural variables STUDYID, DOMAIN, USUBJID, and PCSEQ, but their ItemDef definitions were omitted. Restore only those definitions using the same structure as the corresponding definitions elsewhere in the same define.xml.",
+      "edits": [
+        {
+          "location": "ItemGroupDef IG.PC trailing structural ItemRefs",
+          "before": "ItemDefs IT.PC.STUDYID, IT.PC.DOMAIN, IT.PC.USUBJID, IT.PC.PCSEQ absent",
+          "after": "the four referenced ItemDefs present"
+        }
+      ]
+    },
+    {
+      "path": "CORE-002028/negative/01/data/define.xml",
+      "replacement": "files/CORE-002028/negative/01/data/define.xml",
+      "kind": "define",
+      "effect": "input",
+      "reason": "The PP ItemGroupDef references the four structural variables STUDYID, DOMAIN, USUBJID, and PPSEQ, but their ItemDef definitions were omitted. Restore only those definitions using the same structure as the corresponding definitions elsewhere in the same define.xml.",
+      "edits": [
+        {
+          "location": "ItemGroupDef IG.PP trailing structural ItemRefs",
+          "before": "ItemDefs IT.PP.STUDYID, IT.PP.DOMAIN, IT.PP.USUBJID, IT.PP.PPSEQ absent",
+          "after": "the four referenced ItemDefs present"
+        }
+      ]
+    },
+    {
+      "path": "CORE-002028/positive/01/data/define.xml",
+      "replacement": "files/CORE-002028/positive/01/data/define.xml",
+      "kind": "define",
+      "effect": "input",
+      "reason": "The PP ItemGroupDef references the four structural variables STUDYID, DOMAIN, USUBJID, and PPSEQ, but their ItemDef definitions were omitted. Restore only those definitions using the same structure as the corresponding definitions elsewhere in the same define.xml.",
+      "edits": [
+        {
+          "location": "ItemGroupDef IG.PP trailing structural ItemRefs",
+          "before": "ItemDefs IT.PP.STUDYID, IT.PP.DOMAIN, IT.PP.USUBJID, IT.PP.PPSEQ absent",
+          "after": "the four referenced ItemDefs present"
+        }
+      ]
+    },
+    {
+      "path": "CORE-002028/positive/02/data/define.xml",
+      "replacement": "files/CORE-002028/positive/02/data/define.xml",
+      "kind": "define",
+      "effect": "input",
+      "reason": "The PP ItemGroupDef references the four structural variables STUDYID, DOMAIN, USUBJID, and PPSEQ, but their ItemDef definitions were omitted. Restore only those definitions using the same structure as the corresponding definitions elsewhere in the same define.xml.",
+      "edits": [
+        {
+          "location": "ItemGroupDef IG.PP trailing structural ItemRefs",
+          "before": "ItemDefs IT.PP.STUDYID, IT.PP.DOMAIN, IT.PP.USUBJID, IT.PP.PPSEQ absent",
+          "after": "the four referenced ItemDefs present"
+        }
+      ]
+    },
+    {
+      "path": "CORE-000377/negative/01/data/unit-test-coreid-CG0129-negative.xlsx",
+      "replacement": "files/CORE-000377/negative/01/data/unit-test-coreid-CG0129-negative.xlsx",
+      "kind": "workbook",
+      "effect": "annotation",
+      "reason": "Validation rows 4-5 pointed at worksheet row 13, but the violating SCRNFAIL/NOTASSGN pair is dm.xpt worksheet row 11. The row references and copied values are corrected to that row.",
+      "edits": [
+        {
+          "cell": "D4",
+          "before": 13,
+          "after": 11
+        },
+        {
+          "cell": "F4",
+          "before": "[ABSENT]",
+          "after": "SCRNFAIL"
+        },
+        {
+          "cell": "D5",
+          "before": 13,
+          "after": 11
+        },
+        {
+          "cell": "F5",
+          "before": "SCRNFAIL",
+          "after": "NOTASSGN"
+        }
+      ]
+    },
+    {
+      "path": "CORE-002059/negative/02/data/CORE-002059-negative-02.xlsx",
+      "replacement": "files/CORE-002059/negative/02/data/CORE-002059-negative-02.xlsx",
+      "kind": "workbook",
+      "effect": "annotation",
+      "reason": "Validation!F6 overstates the grouped HLTSUBJI/Y count. The ts.xpt rows contain exactly one qualifying group, so the annotation is corrected from 2 to 1.",
+      "edits": [
+        {
+          "cell": "F6",
+          "before": 2,
+          "after": 1
+        }
+      ]
+    },
+    {
+      "path": "CORE-000118/negative/01/data/unit-test-coreid-CG0404-negative.xlsx",
+      "replacement": "files/CORE-000118/negative/01/data/unit-test-coreid-CG0404-negative.xlsx",
+      "kind": "workbook",
+      "effect": "annotation",
+      "reason": "Validation rows 10 and 13 annotate MHSTAT absence for the mh.xpt findings in error groups 3 and 4, but mislabel the sheet as cm.xpt. Only the sheet name is corrected.",
+      "edits": [
+        {
+          "cell": "B10",
+          "before": "cm.xpt",
+          "after": "mh.xpt"
+        },
+        {
+          "cell": "B13",
+          "before": "cm.xpt",
+          "after": "mh.xpt"
+        }
+      ]
+    },
+    {
+      "path": "CORE-000034/negative/01/data/unit-test-coreid-CG0069-negative.xlsx",
+      "replacement": "files/CORE-000034/negative/01/data/unit-test-coreid-CG0069-negative.xlsx",
+      "kind": "workbook",
+      "effect": "annotation",
+      "reason": "The third unannotated death-date mismatch is ds.xpt worksheet row 25 (DSDECOD=DEATH, DSSTDTC=2019-01-10) against dm.xpt worksheet row 8 with blank DTHDTC. Validation rows 8-10 are added as error group 3.",
+      "edits": [
+        {
+          "row": 8,
+          "before": null,
+          "after": {
+            "A": 3,
+            "B": "ds.xpt",
+            "C": "Record",
+            "D": 25,
+            "E": "DSDECOD",
+            "F": "DEATH"
+          }
+        },
+        {
+          "row": 9,
+          "before": null,
+          "after": {
+            "A": 3,
+            "B": "ds.xpt",
+            "C": "Record",
+            "D": 25,
+            "E": "DSSTDTC",
+            "F": "2019-01-10"
+          }
+        },
+        {
+          "row": 10,
+          "before": null,
+          "after": {
+            "A": 3,
+            "B": "dm.xpt",
+            "C": "Record",
+            "D": 8,
+            "E": "DTHDTC"
+          }
+        }
+      ]
+    },
+    {
+      "path": "CORE-002097/negative/01/data/CORE-002097-negative-01.xlsx",
+      "replacement": "files/CORE-002097/negative/01/data/CORE-002097-negative-01.xlsx",
+      "kind": "workbook",
+      "effect": "input",
+      "reason": "dm.xpt worksheet row 7 duplicated USUBJID CDISC009, while the corresponding SUPPDM rows use CDISC010. Correcting only that USUBJID makes the parent record join the intended supplemental rows and the published Validation annotations.",
+      "edits": [
+        {
+          "sheet": "dm.xpt",
+          "cell": "C7",
+          "before": "CDISC009",
+          "after": "CDISC010"
+        }
+      ]
+    },
+    {
+      "path": "CORE-000088/negative/01/data/unit-test-coreid-CG0149-negative.xlsx",
+      "replacement": "files/CORE-000088/negative/01/data/unit-test-coreid-CG0149-negative.xlsx",
+      "kind": "workbook",
+      "effect": "annotation",
+      "reason": "All 24 tx.xpt rows have SETCD values longer than 8 characters but were omitted from Validation. Error groups 5-28 are added with the actual worksheet row and SETCD value for each row.",
+      "edits": [
+        {
+          "row": 6,
+          "before": null,
+          "after": {
+            "A": 5,
+            "B": "tx.xpt",
+            "C": "Record",
+            "D": 5,
+            "E": "SETCD",
+            "F": "DRUG_A_NON_SMOKER"
+          }
+        },
+        {
+          "row": 7,
+          "before": null,
+          "after": {
+            "A": 6,
+            "B": "tx.xpt",
+            "C": "Record",
+            "D": 6,
+            "E": "SETCD",
+            "F": "DRUG_A_NON_SMOKER"
+          }
+        },
+        {
+          "row": 8,
+          "before": null,
+          "after": {
+            "A": 7,
+            "B": "tx.xpt",
+            "C": "Record",
+            "D": 7,
+            "E": "SETCD",
+            "F": "DRUG_A_NON_SMOKER"
+          }
+        },
+        {
+          "row": 9,
+          "before": null,
+          "after": {
+            "A": 8,
+            "B": "tx.xpt",
+            "C": "Record",
+            "D": 8,
+            "E": "SETCD",
+            "F": "DRUG_A_NON_SMOKER"
+          }
+        },
+        {
+          "row": 10,
+          "before": null,
+          "after": {
+            "A": 9,
+            "B": "tx.xpt",
+            "C": "Record",
+            "D": 9,
+            "E": "SETCD",
+            "F": "DRUG_A_NON_SMOKER"
+          }
+        },
+        {
+          "row": 11,
+          "before": null,
+          "after": {
+            "A": 10,
+            "B": "tx.xpt",
+            "C": "Record",
+            "D": 10,
+            "E": "SETCD",
+            "F": "DRUG_A_NON_SMOKER"
+          }
+        },
+        {
+          "row": 12,
+          "before": null,
+          "after": {
+            "A": 11,
+            "B": "tx.xpt",
+            "C": "Record",
+            "D": 11,
+            "E": "SETCD",
+            "F": "DRUG_A_SMOKER"
+          }
+        },
+        {
+          "row": 13,
+          "before": null,
+          "after": {
+            "A": 12,
+            "B": "tx.xpt",
+            "C": "Record",
+            "D": 12,
+            "E": "SETCD",
+            "F": "DRUG_A_SMOKER"
+          }
+        },
+        {
+          "row": 14,
+          "before": null,
+          "after": {
+            "A": 13,
+            "B": "tx.xpt",
+            "C": "Record",
+            "D": 13,
+            "E": "SETCD",
+            "F": "DRUG_A_SMOKER"
+          }
+        },
+        {
+          "row": 15,
+          "before": null,
+          "after": {
+            "A": 14,
+            "B": "tx.xpt",
+            "C": "Record",
+            "D": 14,
+            "E": "SETCD",
+            "F": "DRUG_A_SMOKER"
+          }
+        },
+        {
+          "row": 16,
+          "before": null,
+          "after": {
+            "A": 15,
+            "B": "tx.xpt",
+            "C": "Record",
+            "D": 15,
+            "E": "SETCD",
+            "F": "DRUG_A_SMOKER"
+          }
+        },
+        {
+          "row": 17,
+          "before": null,
+          "after": {
+            "A": 16,
+            "B": "tx.xpt",
+            "C": "Record",
+            "D": 16,
+            "E": "SETCD",
+            "F": "DRUG_A_SMOKER"
+          }
+        },
+        {
+          "row": 18,
+          "before": null,
+          "after": {
+            "A": 17,
+            "B": "tx.xpt",
+            "C": "Record",
+            "D": 17,
+            "E": "SETCD",
+            "F": "DRUG_B_NON_SMOKER"
+          }
+        },
+        {
+          "row": 19,
+          "before": null,
+          "after": {
+            "A": 18,
+            "B": "tx.xpt",
+            "C": "Record",
+            "D": 18,
+            "E": "SETCD",
+            "F": "DRUG_B_NON_SMOKER"
+          }
+        },
+        {
+          "row": 20,
+          "before": null,
+          "after": {
+            "A": 19,
+            "B": "tx.xpt",
+            "C": "Record",
+            "D": 19,
+            "E": "SETCD",
+            "F": "DRUG_B_NON_SMOKER"
+          }
+        },
+        {
+          "row": 21,
+          "before": null,
+          "after": {
+            "A": 20,
+            "B": "tx.xpt",
+            "C": "Record",
+            "D": 20,
+            "E": "SETCD",
+            "F": "DRUG_B_NON_SMOKER"
+          }
+        },
+        {
+          "row": 22,
+          "before": null,
+          "after": {
+            "A": 21,
+            "B": "tx.xpt",
+            "C": "Record",
+            "D": 21,
+            "E": "SETCD",
+            "F": "DRUG_B_NON_SMOKER"
+          }
+        },
+        {
+          "row": 23,
+          "before": null,
+          "after": {
+            "A": 22,
+            "B": "tx.xpt",
+            "C": "Record",
+            "D": 22,
+            "E": "SETCD",
+            "F": "DRUG_B_NON_SMOKER"
+          }
+        },
+        {
+          "row": 24,
+          "before": null,
+          "after": {
+            "A": 23,
+            "B": "tx.xpt",
+            "C": "Record",
+            "D": 23,
+            "E": "SETCD",
+            "F": "DRUG_B_SMOKER"
+          }
+        },
+        {
+          "row": 25,
+          "before": null,
+          "after": {
+            "A": 24,
+            "B": "tx.xpt",
+            "C": "Record",
+            "D": 24,
+            "E": "SETCD",
+            "F": "DRUG_B_SMOKER"
+          }
+        },
+        {
+          "row": 26,
+          "before": null,
+          "after": {
+            "A": 25,
+            "B": "tx.xpt",
+            "C": "Record",
+            "D": 25,
+            "E": "SETCD",
+            "F": "DRUG_B_SMOKER"
+          }
+        },
+        {
+          "row": 27,
+          "before": null,
+          "after": {
+            "A": 26,
+            "B": "tx.xpt",
+            "C": "Record",
+            "D": 26,
+            "E": "SETCD",
+            "F": "DRUG_B_SMOKER"
+          }
+        },
+        {
+          "row": 28,
+          "before": null,
+          "after": {
+            "A": 27,
+            "B": "tx.xpt",
+            "C": "Record",
+            "D": 27,
+            "E": "SETCD",
+            "F": "DRUG_B_SMOKER"
+          }
+        },
+        {
+          "row": 29,
+          "before": null,
+          "after": {
+            "A": 28,
+            "B": "tx.xpt",
+            "C": "Record",
+            "D": 28,
+            "E": "SETCD",
+            "F": "DRUG_B_SMOKER"
+          }
+        }
+      ]
+    },
+    {
+      "path": "CORE-000597/positive/01/data/unit-test-coreid-CG0043-positive.xlsx",
+      "replacement": "files/CORE-000597/positive/01/data/unit-test-coreid-CG0043-positive.xlsx",
+      "kind": "workbook",
+      "effect": "annotation",
+      "reason": "The positive fixture passes independently; rows below the Validation header are surplus negative-case annotations and are removed without changing input data.",
+      "edits": [
+        {
+          "sheet": "Validation",
+          "row": 2,
+          "before": {
+            "A": 1,
+            "B": "ae.xpt",
+            "C": "Record",
+            "D": 5,
+            "E": "AETERM",
+            "F": "UPSET STOMACH"
+          },
+          "after": null
+        },
+        {
+          "sheet": "Validation",
+          "row": 3,
+          "before": {
+            "A": 1,
+            "B": "ae.xpt",
+            "C": "Record",
+            "D": 5,
+            "E": "AESMIE"
+          },
+          "after": null
+        },
+        {
+          "sheet": "Validation",
+          "row": 4,
+          "before": {
+            "A": 1,
+            "B": "suppae.xpt",
+            "C": "Record",
+            "D": 6,
+            "E": "AESOSP"
+          },
+          "after": null
+        },
+        {
+          "sheet": "Validation",
+          "row": 5,
+          "before": {
+            "A": 2,
+            "B": "ae.xpt",
+            "C": "Record",
+            "D": 8,
+            "E": "AETERM",
+            "F": "BRONCHITIS"
+          },
+          "after": null
+        },
+        {
+          "sheet": "Validation",
+          "row": 6,
+          "before": {
+            "A": 2,
+            "B": "ae.xpt",
+            "C": "Record",
+            "D": 8,
+            "E": "AESMIE",
+            "F": "N"
+          },
+          "after": null
+        },
+        {
+          "sheet": "Validation",
+          "row": 7,
+          "before": {
+            "A": 2,
+            "B": "suppae.xpt",
+            "C": "Record",
+            "D": 9,
+            "E": "AESOSP"
+          },
+          "after": null
+        }
+      ]
+    },
+    {
+      "path": "CORE-002003/positive/03/data/CORE-002003-positive-03.xlsx",
+      "replacement": "files/CORE-002003/positive/03/data/CORE-002003-positive-03.xlsx",
+      "kind": "workbook",
+      "effect": "annotation",
+      "reason": "The positive fixture passes independently; rows below the Validation header are surplus negative-case annotations and are removed without changing input data.",
+      "edits": [
+        {
+          "sheet": "Validation",
+          "row": 2,
+          "before": {
+            "A": 1,
+            "B": "zz.xpt",
+            "C": "Variable",
+            "D": 1,
+            "E": "ZZTRT",
+            "F": "[ABSENT]"
+          },
+          "after": null
+        }
+      ]
+    },
+    {
+      "path": "CORE-000736/positive/01/data/unit-test-coreid-FB1116-positive-2.xlsx",
+      "remove": true,
+      "kind": "workbook",
+      "effect": "assembly",
+      "reason": "The case directory holds two positive workbooks. The approved effective case retains unit-test-coreid-FB1116-positive-1.xlsx only; this second workbook is removed from assembly."
+    },
+    {
+      "path": "CORE-000786/negative/01/data/unit-test-coreid-CG0430-negative.xlsx",
+      "replacement": "files/CORE-000786/negative/01/data/unit-test-coreid-CG0430-negative.xlsx",
+      "kind": "workbook",
+      "effect": "input",
+      "reason": "ti.xpt is a Trial Inclusion/Exclusion dataset, but every data row declares DOMAIN=PR, leaving the workbook outside the TI scope. Correct only those DOMAIN cells to TI.",
+      "edits": [
+        {
+          "sheet": "ti.xpt",
+          "cell": "B5",
+          "before": "PR",
+          "after": "TI"
+        },
+        {
+          "sheet": "ti.xpt",
+          "cell": "B6",
+          "before": "PR",
+          "after": "TI"
+        },
+        {
+          "sheet": "ti.xpt",
+          "cell": "B7",
+          "before": "PR",
+          "after": "TI"
+        }
+      ]
+    },
+    {
+      "path": "CORE-000778/negative/01/data/unit-test-coreid-CG0650-negative.xlsx",
+      "replacement": "files/CORE-000778/negative/01/data/unit-test-coreid-CG0650-negative.xlsx",
+      "kind": "workbook",
+      "effect": "input",
+      "reason": "The AP datasets lack the APID column required to classify them as Associated Persons inputs. Append a Char APID column with non-empty values to both sheets; no existing cell changes.",
+      "edits": [
+        {
+          "sheet": "apdm.xpt",
+          "cell": "AB1",
+          "before": null,
+          "after": "APID"
+        },
+        {
+          "sheet": "apdm.xpt",
+          "cell": "AB2",
+          "before": null,
+          "after": "Associated Persons Identifier"
+        },
+        {
+          "sheet": "apdm.xpt",
+          "cell": "AB3",
+          "before": null,
+          "after": "Char"
+        },
+        {
+          "sheet": "apdm.xpt",
+          "cell": "AB5",
+          "before": null,
+          "after": "AP01"
+        },
+        {
+          "sheet": "apdm.xpt",
+          "cell": "AB6",
+          "before": null,
+          "after": "AP02"
+        },
+        {
+          "sheet": "apdm.xpt",
+          "cell": "AB7",
+          "before": null,
+          "after": "AP03"
+        },
+        {
+          "sheet": "apdrug1ex.xpt",
+          "cell": "S1",
+          "before": null,
+          "after": "APID"
+        },
+        {
+          "sheet": "apdrug1ex.xpt",
+          "cell": "S2",
+          "before": null,
+          "after": "Associated Persons Identifier"
+        },
+        {
+          "sheet": "apdrug1ex.xpt",
+          "cell": "S3",
+          "before": null,
+          "after": "Char"
+        },
+        {
+          "sheet": "apdrug1ex.xpt",
+          "cell": "S5",
+          "before": null,
+          "after": "AP01"
+        },
+        {
+          "sheet": "apdrug1ex.xpt",
+          "cell": "S6",
+          "before": null,
+          "after": "AP02"
+        },
+        {
+          "sheet": "apdrug1ex.xpt",
+          "cell": "S7",
+          "before": null,
+          "after": "AP03"
+        }
+      ]
+    },
+    {
+      "path": "CORE-000862/negative/01/data/unit-test-coreid-FB3205-negative.xlsx",
+      "replacement": "files/CORE-000862/negative/01/data/unit-test-coreid-FB3205-negative.xlsx",
+      "kind": "workbook",
+      "effect": "annotation",
+      "reason": "Sensitivity.md does not limit Dataset output annotations to the first row. Replace representative scalar annotations with the complete comma-separated projection of all non-null submitted values; absent columns and empty projections are unchanged.",
+      "edits": [
+        {
+          "sheet": "Validation",
+          "cell": "F3",
+          "before": null,
+          "after": "43, 141"
+        },
+        {
+          "sheet": "Validation",
+          "cell": "F5",
+          "before": 3,
+          "after": "3, 2, 15, 48, 4, 68, 37, 125, 14, 100, 42"
+        },
+        {
+          "sheet": "Validation",
+          "cell": "F13",
+          "before": -7,
+          "after": "-7, -2, 1, 14, 27, 29, 42, 55, 77, 172"
+        }
+      ]
+    },
+    {
+      "path": "CORE-000864/negative/01/data/unit-test-coreid-FB3206-negative.xlsx",
+      "replacement": "files/CORE-000864/negative/01/data/unit-test-coreid-FB3206-negative.xlsx",
+      "kind": "workbook",
+      "effect": "annotation",
+      "reason": "Sensitivity.md does not limit Dataset output annotations to the first row. Replace representative scalar annotations with the complete comma-separated projection of all non-null submitted values; absent columns and empty projections are unchanged.",
+      "edits": [
+        {
+          "sheet": "Validation",
+          "cell": "F3",
+          "before": 151,
+          "after": "151, 166"
+        },
+        {
+          "sheet": "Validation",
+          "cell": "F5",
+          "before": null,
+          "after": "4, 51, 37, 181, 30, 152, 43"
+        },
+        {
+          "sheet": "Validation",
+          "cell": "F13",
+          "before": -7,
+          "after": "-7, -2, 1, 14, 27, 29, 42, 55, 77, 172"
+        }
+      ]
+    },
+    {
+      "path": "CORE-000740/negative/01/data/unit-test-coreid-CG0287-negative.xlsx",
+      "replacement": "files/CORE-000740/negative/01/data/unit-test-coreid-CG0287-negative.xlsx",
+      "kind": "workbook",
+      "effect": "annotation",
+      "reason": "The finding is dataset-grained: the missing TSPARMCD list is a Dataset-level N/A annotation, not a citation of physical row 5.",
+      "edits": [
+        {
+          "sheet": "Validation",
+          "cell": "C2",
+          "before": "Record",
+          "after": "Dataset"
+        },
+        {
+          "sheet": "Validation",
+          "cell": "D2",
+          "before": 5,
+          "after": "N/A"
+        }
+      ]
+    },
+    {
+      "path": "CORE-000238/negative/01/data/unit-test-coreid-CG0147-negative 1.xlsx",
+      "replacement": "files/CORE-000238/negative/01/data/unit-test-coreid-CG0147-negative 1.xlsx",
+      "kind": "workbook",
+      "effect": "annotation",
+      "reason": "CDISC001 has the same EX dates as in the paired positive case. DM RFXENDTC was moved earlier to trigger the finding. Both EX maxima are 2013-01-23 at EX worksheet row 59. Correct the cited rows and maximum dates in Validation.",
+      "edits": [
+        {
+          "cell": "D3",
+          "before": 55,
+          "after": 59
+        },
+        {
+          "cell": "F3",
+          "before": "2013-01-22",
+          "after": "2013-01-23"
+        },
+        {
+          "cell": "D4",
+          "before": 55,
+          "after": 59
+        },
+        {
+          "cell": "F4",
+          "before": "2013-01-22",
+          "after": "2013-01-23"
+        }
+      ]
+    },
+    {
+      "path": "CORE-000238/negative/02/data/unit-test-coreid-CG0147-negative 2.xlsx",
+      "replacement": "files/CORE-000238/negative/02/data/unit-test-coreid-CG0147-negative 2.xlsx",
+      "kind": "workbook",
+      "effect": "annotation",
+      "reason": "CDISC001 has the same EX dates as in the paired positive case. DM RFXENDTC was moved later to trigger the finding. EXSTDTC peaks at 2013-01-23 in row 59 and EXENDTC at 2013-01-22 in row 58. Correct the cited rows and maximum dates in Validation.",
+      "edits": [
+        {
+          "cell": "D3",
+          "before": 55,
+          "after": 59
+        },
+        {
+          "cell": "F3",
+          "before": "2013-01-24",
+          "after": "2013-01-23"
+        },
+        {
+          "cell": "D4",
+          "before": 54,
+          "after": 58
+        },
+        {
+          "cell": "F4",
+          "before": "2013-01-24",
+          "after": "2013-01-22"
+        }
+      ]
+    },
+    {
+      "path": "CORE-002006/negative/01/data/CORE-002006-negative-01.xlsx",
+      "replacement": "files/CORE-002006/negative/01/data/CORE-002006-negative-01.xlsx",
+      "kind": "workbook",
+      "effect": "annotation",
+      "reason": "sv.xpt VISIT is declared in Define-XML and absent from the submitted schema. Its variable_is_empty value is null. Keep the finding for the missing column.",
+      "edits": [
+        {
+          "cell": "F6",
+          "before": "1",
+          "after": "null"
+        }
+      ]
+    },
+    {
+      "path": "CORE-002006/negative/02/data/CORE-002006-negative-02.xlsx",
+      "replacement": "files/CORE-002006/negative/02/data/CORE-002006-negative-02.xlsx",
+      "kind": "workbook",
+      "effect": "annotation",
+      "reason": "tv.xpt TVENRL is declared in Define-XML and absent from the submitted schema. Its variable_is_empty value is null. Keep the finding for the missing column.",
+      "edits": [
+        {
+          "cell": "F11",
+          "before": "1",
+          "after": "null"
+        }
+      ]
+    },
+    {
+      "path": "CORE-002030/negative/01/data/CORE-002030-negative-01.xlsx",
+      "replacement": "files/CORE-002030/negative/01/data/CORE-002030-negative-01.xlsx",
+      "kind": "workbook",
+      "effect": "annotation",
+      "reason": "sv.xpt SVPRESP is declared in Define-XML and absent from the submitted schema. Its variable_is_empty value is null. Keep the finding for the missing column.",
+      "edits": [
+        {
+          "cell": "F6",
+          "before": "1",
+          "after": "null"
+        }
+      ]
+    },
+    {
+      "path": "CORE-002030/negative/02/data/CORE-002030-negative-02.xlsx",
+      "replacement": "files/CORE-002030/negative/02/data/CORE-002030-negative-02.xlsx",
+      "kind": "workbook",
+      "effect": "annotation",
+      "reason": "tv.xpt ARMCD is declared in Define-XML and absent from the submitted schema. Its variable_is_empty value is null. Keep the finding for the missing column.",
+      "edits": [
+        {
+          "cell": "F11",
+          "before": "1",
+          "after": "null"
+        }
+      ]
+    },
+    {
+      "path": "CORE-002077/negative/01/data/CORE-002077-negative-01.xlsx",
+      "replacement": "files/CORE-002077/negative/01/data/CORE-002077-negative-01.xlsx",
+      "kind": "workbook",
+      "effect": "annotation",
+      "reason": "Seven Define-XML variables are absent from the submitted schemas, so variable_is_empty is null. LB EPOCH is a submitted empty column, so its variable_name is EPOCH and its emptiness remains true. The four LB roles are Timing in the selected SDTMIG 3.4 Library and the Check compares against that spelling.",
+      "edits": [
+        {
+          "cell": "F7",
+          "before": "1",
+          "after": "null"
+        },
+        {
+          "cell": "F13",
+          "before": "1",
+          "after": "null"
+        },
+        {
+          "cell": "F19",
+          "before": "1",
+          "after": "null"
+        },
+        {
+          "cell": "F25",
+          "before": "1",
+          "after": "null"
+        },
+        {
+          "cell": "F31",
+          "before": "1",
+          "after": "null"
+        },
+        {
+          "cell": "F37",
+          "before": "1",
+          "after": "null"
+        },
+        {
+          "cell": "F49",
+          "before": "1",
+          "after": "null"
+        },
+        {
+          "cell": "F29",
+          "before": "TIming",
+          "after": "Timing"
+        },
+        {
+          "cell": "F35",
+          "before": "TIming",
+          "after": "Timing"
+        },
+        {
+          "cell": "F41",
+          "before": "TIming",
+          "after": "Timing"
+        },
+        {
+          "cell": "F47",
+          "before": "TIming",
+          "after": "Timing"
+        },
+        {
+          "cell": "F42",
+          "before": "null",
+          "after": "EPOCH"
+        }
+      ]
+    },
+    {
+      "path": "CORE-000016/negative/01/data/unit-test-coreid-CG0089-negative.xlsx",
+      "replacement": "files/CORE-000016/negative/01/data/unit-test-coreid-CG0089-negative.xlsx",
+      "kind": "workbook",
+      "effect": "annotation",
+      "reason": "The workbook declares TIG 1.0 SDTM and the rule selects INDH. AG, BE, CE, HO, ML, and PR are outside the INDH domain list. Remove their Validation rows while retaining all datasets and the 13 findings for CM, EC, MH, and SU.",
+      "edits": [
+        {
+          "row": 2,
+          "before": {
+            "A": 1,
+            "B": "ag.xpt",
+            "C": "Record",
+            "D": 5,
+            "E": "AGPRESP"
+          },
+          "after": null
+        },
+        {
+          "row": 3,
+          "before": {
+            "A": 1,
+            "B": "ag.xpt",
+            "C": "Record",
+            "D": 5,
+            "E": "AGOCCUR",
+            "F": "Y"
+          },
+          "after": null
+        },
+        {
+          "row": 4,
+          "before": {
+            "A": 2,
+            "B": "ag.xpt",
+            "C": "Record",
+            "D": 6,
+            "E": "AGPRESP"
+          },
+          "after": null
+        },
+        {
+          "row": 5,
+          "before": {
+            "A": 2,
+            "B": "ag.xpt",
+            "C": "Record",
+            "D": 6,
+            "E": "AGOCCUR",
+            "F": "N"
+          },
+          "after": null
+        },
+        {
+          "row": 6,
+          "before": {
+            "A": 3,
+            "B": "ag.xpt",
+            "C": "Record",
+            "D": 7,
+            "E": "AGPRESP"
+          },
+          "after": null
+        },
+        {
+          "row": 7,
+          "before": {
+            "A": 3,
+            "B": "ag.xpt",
+            "C": "Record",
+            "D": 7,
+            "E": "AGOCCUR",
+            "F": "Y"
+          },
+          "after": null
+        },
+        {
+          "row": 20,
+          "before": {
+            "A": 10,
+            "B": "ml.xpt",
+            "C": "Record",
+            "D": 5,
+            "E": "MLPRESP"
+          },
+          "after": null
+        },
+        {
+          "row": 21,
+          "before": {
+            "A": 10,
+            "B": "ml.xpt",
+            "C": "Record",
+            "D": 5,
+            "E": "MLOCCUR",
+            "F": "Y"
+          },
+          "after": null
+        },
+        {
+          "row": 22,
+          "before": {
+            "A": 11,
+            "B": "ml.xpt",
+            "C": "Record",
+            "D": 6,
+            "E": "MLPRESP"
+          },
+          "after": null
+        },
+        {
+          "row": 23,
+          "before": {
+            "A": 11,
+            "B": "ml.xpt",
+            "C": "Record",
+            "D": 6,
+            "E": "MLOCCUR",
+            "F": "N"
+          },
+          "after": null
+        },
+        {
+          "row": 24,
+          "before": {
+            "A": 12,
+            "B": "ml.xpt",
+            "C": "Record",
+            "D": 7,
+            "E": "MLPRESP"
+          },
+          "after": null
+        },
+        {
+          "row": 25,
+          "before": {
+            "A": 12,
+            "B": "ml.xpt",
+            "C": "Record",
+            "D": 7,
+            "E": "MLOCCUR",
+            "F": "Y"
+          },
+          "after": null
+        },
+        {
+          "row": 26,
+          "before": {
+            "A": 13,
+            "B": "pr.xpt",
+            "C": "Record",
+            "D": 5,
+            "E": "PRPRESP"
+          },
+          "after": null
+        },
+        {
+          "row": 27,
+          "before": {
+            "A": 13,
+            "B": "pr.xpt",
+            "C": "Record",
+            "D": 5,
+            "E": "PROCCUR",
+            "F": "Y"
+          },
+          "after": null
+        },
+        {
+          "row": 28,
+          "before": {
+            "A": 14,
+            "B": "pr.xpt",
+            "C": "Record",
+            "D": 6,
+            "E": "PRPRESP"
+          },
+          "after": null
+        },
+        {
+          "row": 29,
+          "before": {
+            "A": 14,
+            "B": "pr.xpt",
+            "C": "Record",
+            "D": 6,
+            "E": "PROCCUR",
+            "F": "N"
+          },
+          "after": null
+        },
+        {
+          "row": 30,
+          "before": {
+            "A": 15,
+            "B": "pr.xpt",
+            "C": "Record",
+            "D": 7,
+            "E": "PRPRESP"
+          },
+          "after": null
+        },
+        {
+          "row": 31,
+          "before": {
+            "A": 15,
+            "B": "pr.xpt",
+            "C": "Record",
+            "D": 7,
+            "E": "PROCCUR",
+            "F": "Y"
+          },
+          "after": null
+        },
+        {
+          "row": 38,
+          "before": {
+            "A": 19,
+            "B": "be.xpt",
+            "C": "Record",
+            "D": 5,
+            "E": "BEPRESP"
+          },
+          "after": null
+        },
+        {
+          "row": 39,
+          "before": {
+            "A": 19,
+            "B": "be.xpt",
+            "C": "Record",
+            "D": 5,
+            "E": "BEOCCUR",
+            "F": "Y"
+          },
+          "after": null
+        },
+        {
+          "row": 40,
+          "before": {
+            "A": 20,
+            "B": "be.xpt",
+            "C": "Record",
+            "D": 6,
+            "E": "BEPRESP"
+          },
+          "after": null
+        },
+        {
+          "row": 41,
+          "before": {
+            "A": 20,
+            "B": "be.xpt",
+            "C": "Record",
+            "D": 6,
+            "E": "BEOCCUR",
+            "F": "N"
+          },
+          "after": null
+        },
+        {
+          "row": 42,
+          "before": {
+            "A": 21,
+            "B": "be.xpt",
+            "C": "Record",
+            "D": 7,
+            "E": "BEPRESP"
+          },
+          "after": null
+        },
+        {
+          "row": 43,
+          "before": {
+            "A": 21,
+            "B": "be.xpt",
+            "C": "Record",
+            "D": 7,
+            "E": "BEOCCUR",
+            "F": "Y"
+          },
+          "after": null
+        },
+        {
+          "row": 44,
+          "before": {
+            "A": 22,
+            "B": "be.xpt",
+            "C": "Record",
+            "D": 8,
+            "E": "BEPRESP"
+          },
+          "after": null
+        },
+        {
+          "row": 45,
+          "before": {
+            "A": 22,
+            "B": "be.xpt",
+            "C": "Record",
+            "D": 8,
+            "E": "BEOCCUR",
+            "F": "N"
+          },
+          "after": null
+        },
+        {
+          "row": 46,
+          "before": {
+            "A": 23,
+            "B": "ce.xpt",
+            "C": "Record",
+            "D": 5,
+            "E": "CEPRESP"
+          },
+          "after": null
+        },
+        {
+          "row": 47,
+          "before": {
+            "A": 23,
+            "B": "ce.xpt",
+            "C": "Record",
+            "D": 5,
+            "E": "CEOCCUR",
+            "F": "Y"
+          },
+          "after": null
+        },
+        {
+          "row": 48,
+          "before": {
+            "A": 24,
+            "B": "ce.xpt",
+            "C": "Record",
+            "D": 6,
+            "E": "CEPRESP"
+          },
+          "after": null
+        },
+        {
+          "row": 49,
+          "before": {
+            "A": 24,
+            "B": "ce.xpt",
+            "C": "Record",
+            "D": 6,
+            "E": "CEOCCUR",
+            "F": "Y"
+          },
+          "after": null
+        },
+        {
+          "row": 50,
+          "before": {
+            "A": 25,
+            "B": "ce.xpt",
+            "C": "Record",
+            "D": 7,
+            "E": "CEPRESP"
+          },
+          "after": null
+        },
+        {
+          "row": 51,
+          "before": {
+            "A": 25,
+            "B": "ce.xpt",
+            "C": "Record",
+            "D": 7,
+            "E": "CEOCCUR",
+            "F": "Y"
+          },
+          "after": null
+        },
+        {
+          "row": 52,
+          "before": {
+            "A": 26,
+            "B": "ce.xpt",
+            "C": "Record",
+            "D": 8,
+            "E": "CEPRESP"
+          },
+          "after": null
+        },
+        {
+          "row": 53,
+          "before": {
+            "A": 26,
+            "B": "ce.xpt",
+            "C": "Record",
+            "D": 8,
+            "E": "CEOCCUR",
+            "F": "N"
+          },
+          "after": null
+        },
+        {
+          "row": 54,
+          "before": {
+            "A": 27,
+            "B": "ho.xpt",
+            "C": "Record",
+            "D": 5,
+            "E": "HOPRESP"
+          },
+          "after": null
+        },
+        {
+          "row": 55,
+          "before": {
+            "A": 27,
+            "B": "ho.xpt",
+            "C": "Record",
+            "D": 5,
+            "E": "HOOCCUR",
+            "F": "Y"
+          },
+          "after": null
+        },
+        {
+          "row": 56,
+          "before": {
+            "A": 28,
+            "B": "ho.xpt",
+            "C": "Record",
+            "D": 6,
+            "E": "HOPRESP"
+          },
+          "after": null
+        },
+        {
+          "row": 57,
+          "before": {
+            "A": 28,
+            "B": "ho.xpt",
+            "C": "Record",
+            "D": 6,
+            "E": "HOOCCUR",
+            "F": "Y"
+          },
+          "after": null
+        },
+        {
+          "row": 58,
+          "before": {
+            "A": 29,
+            "B": "ho.xpt",
+            "C": "Record",
+            "D": 7,
+            "E": "HOPRESP"
+          },
+          "after": null
+        },
+        {
+          "row": 59,
+          "before": {
+            "A": 29,
+            "B": "ho.xpt",
+            "C": "Record",
+            "D": 7,
+            "E": "HOOCCUR",
+            "F": "Y"
+          },
+          "after": null
+        },
+        {
+          "row": 60,
+          "before": {
+            "A": 30,
+            "B": "ho.xpt",
+            "C": "Record",
+            "D": 8,
+            "E": "HOPRESP"
+          },
+          "after": null
+        },
+        {
+          "row": 61,
+          "before": {
+            "A": 30,
+            "B": "ho.xpt",
+            "C": "Record",
+            "D": 8,
+            "E": "HOOCCUR",
+            "F": "N"
+          },
+          "after": null
+        }
+      ]
+    },
+    {
+      "path": "CORE-000097/negative/01/data/unit-test-coreid-CG0218-negative.xlsx",
+      "replacement": "files/CORE-000097/negative/01/data/unit-test-coreid-CG0218-negative.xlsx",
+      "kind": "workbook",
+      "effect": "annotation",
+      "reason": "For error group 6, the date-only SVSTDTC in SV worksheet row 15 falls on both SE intervals at shared day precision. SE row 9 has the same EPOCH as SV. SE row 8 (SCREENING) satisfies the inclusive date checks and has the mismatching EPOCH. Cite row 8 and its original values.",
+      "edits": [
+        {
+          "cell": "D35",
+          "before": 9,
+          "after": 8
+        },
+        {
+          "cell": "F35",
+          "before": "TREATMENT",
+          "after": "SCREENING"
+        },
+        {
+          "cell": "D36",
+          "before": 9,
+          "after": 8
+        },
+        {
+          "cell": "F36",
+          "before": "2025-06-17T09:52",
+          "after": "2025-06-10"
+        },
+        {
+          "cell": "D37",
+          "before": 9,
+          "after": 8
+        },
+        {
+          "cell": "F37",
+          "before": "2025-12-18T04:22",
+          "after": "2025-06-17T09:52"
+        }
+      ]
+    },
+    {
+      "path": "CORE-000699/FB3001.352efd54-d52f-49c2-97ab-eea0b7606a80.yml",
+      "replacement": "files/CORE-000699/FB3001.352efd54-d52f-49c2-97ab-eea0b7606a80.yml",
+      "kind": "rule",
+      "effect": "rule",
+      "reason": "Report the standard unit that the Check compares on each Group contributor so the user can see the conflicting units.",
+      "edits": [
+        {
+          "line": 168,
+          "location": "Outcome.Output Variables",
+          "before": "standard unit omitted",
+          "after": "append --STRESU"
+        }
+      ]
+    },
+    {
+      "path": "CORE-000699/negative/01/data/unit-test-coreid-FB3001-negative 1.xlsx",
+      "replacement": "files/CORE-000699/negative/01/data/unit-test-coreid-FB3001-negative 1.xlsx",
+      "kind": "workbook",
+      "effect": "annotation",
+      "reason": "Annotate the standard unit for every contributing FA and LB worksheet row in the four existing inconsistency groups. The submitted data and existing key annotations are preserved.",
+      "edits": [
+        {
+          "row": 26,
+          "before": null,
+          "after": {
+            "A": 1,
+            "B": "fa.xpt",
+            "C": "Record",
+            "D": 5,
+            "E": "FASTRESU",
+            "F": "mm"
+          }
+        },
+        {
+          "row": 27,
+          "before": null,
+          "after": {
+            "A": 1,
+            "B": "fa.xpt",
+            "C": "Record",
+            "D": 7,
+            "E": "FASTRESU",
+            "F": "mm"
+          }
+        },
+        {
+          "row": 28,
+          "before": null,
+          "after": {
+            "A": 1,
+            "B": "fa.xpt",
+            "C": "Record",
+            "D": 9,
+            "E": "FASTRESU",
+            "F": "cm"
+          }
+        },
+        {
+          "row": 29,
+          "before": null,
+          "after": {
+            "A": 1,
+            "B": "fa.xpt",
+            "C": "Record",
+            "D": 11,
+            "E": "FASTRESU",
+            "F": "mm"
+          }
+        },
+        {
+          "row": 30,
+          "before": null,
+          "after": {
+            "A": 2,
+            "B": "fa.xpt",
+            "C": "Record",
+            "D": 6,
+            "E": "FASTRESU",
+            "F": "cm"
+          }
+        },
+        {
+          "row": 31,
+          "before": null,
+          "after": {
+            "A": 2,
+            "B": "fa.xpt",
+            "C": "Record",
+            "D": 8,
+            "E": "FASTRESU",
+            "F": "mm"
+          }
+        },
+        {
+          "row": 32,
+          "before": null,
+          "after": {
+            "A": 2,
+            "B": "fa.xpt",
+            "C": "Record",
+            "D": 10,
+            "E": "FASTRESU",
+            "F": "mm"
+          }
+        },
+        {
+          "row": 33,
+          "before": null,
+          "after": {
+            "A": 2,
+            "B": "fa.xpt",
+            "C": "Record",
+            "D": 12,
+            "E": "FASTRESU",
+            "F": "cm"
+          }
+        },
+        {
+          "row": 34,
+          "before": null,
+          "after": {
+            "A": 3,
+            "B": "lb.xpt",
+            "C": "Record",
+            "D": 5,
+            "E": "LBSTRESU",
+            "F": "g/L"
+          }
+        },
+        {
+          "row": 35,
+          "before": null,
+          "after": {
+            "A": 3,
+            "B": "lb.xpt",
+            "C": "Record",
+            "D": 7,
+            "E": "LBSTRESU",
+            "F": "g/L"
+          }
+        },
+        {
+          "row": 36,
+          "before": null,
+          "after": {
+            "A": 3,
+            "B": "lb.xpt",
+            "C": "Record",
+            "D": 9,
+            "E": "LBSTRESU",
+            "F": "10^9/L"
+          }
+        },
+        {
+          "row": 37,
+          "before": null,
+          "after": {
+            "A": 4,
+            "B": "lb.xpt",
+            "C": "Record",
+            "D": 6,
+            "E": "LBSTRESU",
+            "F": "10^9/L"
+          }
+        },
+        {
+          "row": 38,
+          "before": null,
+          "after": {
+            "A": 4,
+            "B": "lb.xpt",
+            "C": "Record",
+            "D": 8,
+            "E": "LBSTRESU",
+            "F": "10^9/L"
+          }
+        },
+        {
+          "row": 39,
+          "before": null,
+          "after": {
+            "A": 4,
+            "B": "lb.xpt",
+            "C": "Record",
+            "D": 10,
+            "E": "LBSTRESU",
+            "F": "g/L"
+          }
+        }
+      ]
+    },
+    {
+      "path": "CORE-000291/CG0105,TIG0370.9c9fc3bc-de91-403e-9eb5-2ff7a18cfb55.yml",
+      "replacement": "files/CORE-000291/CG0105,TIG0370.9c9fc3bc-de91-403e-9eb5-2ff7a18cfb55.yml",
+      "kind": "rule",
+      "effect": "rule",
+      "reason": "EC existence is checked against the submitted domain inventory. EXVAMT existence is checked against the EX schema. Remove the redundant EX self-match.",
+      "edits": [
+        {
+          "line": 86,
+          "location": "Match Datasets",
+          "before": "EX joined to EX by USUBJID",
+          "after": null
+        }
+      ]
+    },
+    {
+      "path": "CORE-002006/positive/02/data/define.xml",
+      "replacement": "files/CORE-002006/positive/02/data/define.xml",
+      "kind": "define",
+      "effect": "input",
+      "reason": "Restore the ItemDef elements referenced by the existing SV and TV ItemRefs using the matching positive/01 definitions.",
+      "edits": [
+        {
+          "location": "ItemDef IT.SV.SVENDY",
+          "before": "missing",
+          "after": "same ItemDef as CORE-002006/positive/01/data/define.xml"
+        },
+        {
+          "location": "ItemDef IT.TV.TVENRL",
+          "before": "missing",
+          "after": "same ItemDef as CORE-002006/positive/01/data/define.xml"
+        }
+      ]
+    },
+    {
+      "path": "CORE-002006/positive/02/data/CORE-002006-positive-02.xlsx",
+      "replacement": "files/CORE-002006/positive/02/data/CORE-002006-positive-02.xlsx",
+      "kind": "workbook",
+      "effect": "input",
+      "reason": "SV row 6 has equal start and end dates and start study day 1, so its end study day is 1. TV row 8 uses the enrollment rule from positive/01 for the same VISITNUM 4 and start rule.",
+      "edits": [
+        {
+          "sheet": "sv.xpt",
+          "cell": "K6",
+          "before": "",
+          "after": 1
+        },
+        {
+          "sheet": "tv.xpt",
+          "cell": "G8",
+          "before": "",
+          "after": "test"
+        }
+      ]
+    },
+    {
+      "path": "CORE-002030/positive/02/data/define.xml",
+      "replacement": "files/CORE-002030/positive/02/data/define.xml",
+      "kind": "define",
+      "effect": "input",
+      "reason": "Restore the ItemDef elements referenced by the existing SV and TV ItemRefs using the matching positive/01 definitions.",
+      "edits": [
+        {
+          "location": "ItemDef IT.SV.SVENDTC",
+          "before": "missing",
+          "after": "same ItemDef as CORE-002030/positive/01/data/define.xml"
+        },
+        {
+          "location": "ItemDef IT.SV.SVENDY",
+          "before": "missing",
+          "after": "same ItemDef as CORE-002030/positive/01/data/define.xml"
+        },
+        {
+          "location": "ItemDef IT.TV.ARMCD",
+          "before": "missing",
+          "after": "same ItemDef as CORE-002030/positive/01/data/define.xml"
+        },
+        {
+          "location": "ItemDef IT.TV.TVENRL",
+          "before": "missing",
+          "after": "same ItemDef as CORE-002030/positive/01/data/define.xml"
+        }
+      ]
+    },
+    {
+      "path": "CORE-002030/positive/02/data/CORE-002030-positive-02.xlsx",
+      "replacement": "files/CORE-002030/positive/02/data/CORE-002030-positive-02.xlsx",
+      "kind": "workbook",
+      "effect": "input",
+      "reason": "Use the end date from positive/03 for the same subject and screening visit at SV row 5, matching the start date in this case.",
+      "edits": [
+        {
+          "sheet": "sv.xpt",
+          "cell": "I5",
+          "before": null,
+          "after": "2021-04-27"
+        }
+      ]
+    },
+    {
+      "path": "CORE-001081/negative/01/data/define.xml",
+      "replacement": "files/CORE-001081/negative/01/data/define.xml",
+      "kind": "define",
+      "effect": "input",
+      "reason": "The XD ItemRef declares XDLNKID as an Identifier. Correct the unreferenced Link ID definition to the same name and OID so the reference resolves.",
+      "edits": [
+        {
+          "line": 5566,
+          "location": "ItemDef IT.XD.XDLNKID",
+          "before": "<ItemDef OID=\"IT.XD.DDLNKID\" Name=\"DDLNKID\" DataType=\"text\" Length=\"50\" SASFieldName=\"DDLNKID\">",
+          "after": "<ItemDef OID=\"IT.XD.XDLNKID\" Name=\"XDLNKID\" DataType=\"text\" Length=\"50\" SASFieldName=\"XDLNKID\">"
+        }
+      ]
+    },
+    {
+      "path": "CORE-001081/positive/01/data/define.xml",
+      "replacement": "files/CORE-001081/positive/01/data/define.xml",
+      "kind": "define",
+      "effect": "input",
+      "reason": "The XD ItemRef declares XDLNKID as an Identifier. Correct the unreferenced Link ID definition to the same name and OID so the reference resolves.",
+      "edits": [
+        {
+          "line": 5566,
+          "location": "ItemDef IT.XD.XDLNKID",
+          "before": "<ItemDef OID=\"IT.XD.DDLNKID\" Name=\"DDLNKID\" DataType=\"text\" Length=\"50\" SASFieldName=\"DDLNKID\">",
+          "after": "<ItemDef OID=\"IT.XD.XDLNKID\" Name=\"XDLNKID\" DataType=\"text\" Length=\"50\" SASFieldName=\"XDLNKID\">"
+        }
+      ]
+    },
+    {
+      "path": "CORE-002050/negative/01/data/CORE-002050-negative-01.xlsx",
+      "replacement": "files/CORE-002050/negative/01/data/CORE-002050-negative-01.xlsx",
+      "kind": "workbook",
+      "effect": "input",
+      "reason": "Select SDTM CT 2025-03-28 for the regression. With the pinned FDA TAUG table, the original annotations identify an FDA-only mismatch and a CT-only mismatch.",
+      "edits": [
+        {
+          "sheet": "Library",
+          "row": 3,
+          "before": null,
+          "after": {"A": "sdtmct", "B": "2025-03-28"}
+        }
+      ]
+    },
+    {
+      "path": "CORE-002050/positive/01/data/CORE-002050-positive-01.xlsx",
+      "replacement": "files/CORE-002050/positive/01/data/CORE-002050-positive-01.xlsx",
+      "kind": "workbook",
+      "effect": "input",
+      "reason": "Select the same regression CT package as negative/01. The submitted TAUG matches both pinned lists.",
+      "edits": [
+        {
+          "sheet": "Library",
+          "row": 3,
+          "before": null,
+          "after": {"A": "sdtmct", "B": "2025-03-28"}
+        }
+      ]
+    },
+    {
+      "path": "CORE-002057/negative/01/data/CORE-002057-negative-01.xlsx",
+      "replacement": "files/CORE-002057/negative/01/data/CORE-002057-negative-01.xlsx",
+      "kind": "workbook",
+      "effect": "input",
+      "reason": "Use the SDTM CT version declared in TSVCDVER. Store the model version submitted under SDTIGVER as character text, as required by the declared TSVAL type. Reflect the same type in its original annotation.",
+      "edits": [
+        {
+          "sheet": "Library",
+          "row": 3,
+          "before": null,
+          "after": {"A": "sdtmct", "B": "2025-03-28"}
+        },
+        {
+          "sheet": "ts.xpt",
+          "cell": "G5",
+          "before": 1.1000000000000001,
+          "after": "1.1"
+        },
+        {
+          "cell": "F3",
+          "before": 1.1000000000000001,
+          "after": "1.1"
+        }
+      ]
+    },
+    {
+      "path": "CORE-002057/positive/01/data/CORE-002057-positive-01.xlsx",
+      "replacement": "files/CORE-002057/positive/01/data/CORE-002057-positive-01.xlsx",
+      "kind": "workbook",
+      "effect": "input",
+      "reason": "Use the SDTM CT version declared in TSVCDVER. Store the model version as character text, as required by the declared TSVAL type.",
+      "edits": [
+        {
+          "sheet": "Library",
+          "row": 3,
+          "before": null,
+          "after": {"A": "sdtmct", "B": "2025-03-28"}
+        },
+        {
+          "sheet": "ts.xpt",
+          "cell": "G6",
+          "before": 1.1,
+          "after": "1.1"
+        }
+      ]
+    },
+    {
+      "path": "CORE-002123/negative/01/data/CORE-002123-negative-01.xlsx",
+      "replacement": "files/CORE-002123/negative/01/data/CORE-002123-negative-01.xlsx",
+      "kind": "workbook",
+      "effect": "input",
+      "reason": "Use SDTM CT 2026-09-25 as the regression package, matching the sibling negative/02 declaration. negative/01 Validation annotates the original submitted values and the corresponding worksheet rows.",
+      "edits": [
+        {
+          "sheet": "Library",
+          "row": 3,
+          "before": null,
+          "after": {
+            "A": "sdtmct",
+            "B": "2026-09-25"
+          }
+        },
+        {
+          "cell": "F11",
+          "before": "Y",
+          "after": "Yes"
+        },
+        {
+          "cell": "D9",
+          "before": 5,
+          "after": 6
+        },
+        {
+          "cell": "D13",
+          "before": 5,
+          "after": 8
+        },
+        {
+          "cell": "D17",
+          "before": 5,
+          "after": 9
+        },
+        {
+          "cell": "D21",
+          "before": 5,
+          "after": 10
+        },
+        {
+          "cell": "F19",
+          "before": 77,
+          "after": "77"
+        }
+      ]
+    },
+    {
+      "path": "CORE-002123/positive/01/data/CORE-002123-positive-01.xlsx",
+      "replacement": "files/CORE-002123/positive/01/data/CORE-002123-positive-01.xlsx",
+      "kind": "workbook",
+      "effect": "input",
+      "reason": "Use SDTM CT 2026-09-25 as the regression package, matching the sibling negative/02 declaration. The original workbook declares SDTMIG 3.4.",
+      "edits": [
+        {
+          "sheet": "Library",
+          "row": 3,
+          "before": null,
+          "after": {
+            "A": "sdtmct",
+            "B": "2026-09-25"
+          }
+        }
+      ]
+    },
+    {
+      "path": "CORE-002123/CORE-002123,CG0011,FB1701.yml",
+      "replacement": "files/CORE-002123/CORE-002123,CG0011,FB1701.yml",
+      "kind": "rule",
+      "effect": "rule",
+      "reason": "The cited guidance requires the exact submitted terminology. Compare the cell to the resolved candidate terms using whole-value membership.",
+      "edits": [
+        {
+          "line": 179,
+          "location": "Check.all[3].operator",
+          "before": "is_not_substring_of",
+          "after": "is_not_contained_by"
+        }
+      ]
+    }
+  ]
+}

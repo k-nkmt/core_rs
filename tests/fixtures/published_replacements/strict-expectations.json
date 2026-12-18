@@ -1,0 +1,481 @@
+{
+  "CORE-002050/negative/01": {
+    "basis": "The local FDA TAUG fixture and SDTM CT 2025-03-28 reproduce the two original Validation rows. The influenza value is absent from the FDA list, and the dyslipidemia value is absent from the selected CT list.",
+    "covers_input_corrections": [
+      {
+        "path": "upstream/sdtm_rules/CORE-002050/negative/01/data/CORE-002050-negative-01.xlsx",
+        "location": "Library row 3",
+        "before": null,
+        "after": {"A": "sdtmct", "B": "2025-03-28"},
+        "reason": "Select SDTM CT 2025-03-28 for the regression. With the pinned FDA TAUG table, the original annotations identify an FDA-only mismatch and a CT-only mismatch."
+      }
+    ]
+  },
+  "CORE-002057/negative/01": {
+    "basis": "TSVCDVER declares SDTM CT 2025-03-28. Both version swaps are in the FDA catalog but fail the parameter-specific CT set. The two 9.9 values fail both checks. The worksheet's declared TSVAL type is character, so the model version in the input and annotation is the string 1.1.",
+    "covers_input_corrections": [
+      {
+        "path": "upstream/sdtm_rules/CORE-002057/negative/01/data/CORE-002057-negative-01.xlsx",
+        "location": "Library row 3, ts.xpt!G5, Validation!F3",
+        "before": "upstream file",
+        "after": "replacement file (3 documented edits)",
+        "reason": "Use the SDTM CT version declared in TSVCDVER. Store the model version submitted under SDTIGVER as character text, as required by the declared TSVAL type. Reflect the same type in its original annotation."
+      }
+    ]
+  },
+  "CORE-001081/negative/01": {
+    "basis": "XD declares IT.XD.XDLNKID with role Identifier. Its Link ID definition now resolves and the linked SDTM model supplies Identifier through --LNKID. The original workbook independently specifies the seven mismatches for SV, LB, and XD.",
+    "covers_input_corrections": [
+      {
+        "path": "upstream/sdtm_rules/CORE-001081/negative/01/data/define.xml",
+        "reason": "The XD ItemRef declares XDLNKID as an Identifier. Correct the unreferenced Link ID definition to the same name and OID so the reference resolves.",
+        "line": 5566,
+        "location": "ItemDef IT.XD.XDLNKID",
+        "before": "<ItemDef OID=\"IT.XD.DDLNKID\" Name=\"DDLNKID\" DataType=\"text\" Length=\"50\" SASFieldName=\"DDLNKID\">",
+        "after": "<ItemDef OID=\"IT.XD.XDLNKID\" Name=\"XDLNKID\" DataType=\"text\" Length=\"50\" SASFieldName=\"XDLNKID\">"
+      }
+    ]
+  },
+  "CORE-002123/negative/01": {
+    "basis": "The SDTM CT 2026-09-25 package is explicitly selected for this fixture. The corrected Validation rows identify five values absent from their non-extensible codelists at the original submitted worksheet positions.",
+    "covers_input_corrections": [
+      {
+        "path": "upstream/sdtm_rules/CORE-002123/negative/01/data/CORE-002123-negative-01.xlsx",
+        "location": "Library row 3, Validation!F11, Validation!D9, Validation!D13, Validation!D17, Validation!D21, Validation!F19",
+        "before": "upstream file",
+        "after": "replacement file (7 documented edits)",
+        "reason": "Use SDTM CT 2026-09-25 as the regression package, matching the sibling negative/02 declaration. negative/01 Validation annotates the original submitted values and the corresponding worksheet rows."
+      }
+    ]
+  },
+  "CORE-000016/negative/01": {
+    "basis": "The workbook declares TIG 1.0 SDTM and the public rule selects INDH. The pinned upstream cdisc-org/cdisc-rules-engine constants/use_cases.py (e4d5b736) gives INDH membership for the submitted domains as listed below. The rule's Classes and Domains selectors also apply. The findings come from the corrected Validation sheet and the submitted data.",
+    "tig_scope": {
+      "reference": "tig-1-0-sdtm",
+      "use_case": "INDH",
+      "domain_membership": {
+        "AE": true,
+        "AG": false,
+        "BE": false,
+        "CE": false,
+        "CM": true,
+        "DS": true,
+        "DV": true,
+        "EC": true,
+        "EX": true,
+        "HO": false,
+        "MH": true,
+        "ML": false,
+        "PR": false,
+        "SU": true
+      }
+    }
+  },
+  "CORE-002123/negative/02": {
+    "basis": "The corrected workbook declares SDTM CT 2026-09-25, matching the Define-XML STD.2 links. Under that package the non-extensible candidate codelists independently contain the published terms and exclude the submitted values EXTREME (AESEV row 2), YES (AESER row 4), FEMALE (SEX row 2), and YRS (AGEU row 4), exactly as Validation rows 2-17 annotate.",
+    "covers_input_corrections": [
+      {
+        "path": "upstream/sdtm_rules/CORE-002123/negative/02/data/CORE-002123-negative-02.xlsx",
+        "location": "Library row 3",
+        "before": null,
+        "after": {
+          "A": "sdtmct",
+          "B": "2026-09-25"
+        },
+        "reason": "The supplied Define-XML links the affected codelists to STD.2 (SDTM CT 2026-09-25). The original Library sheet declares only sdtmig 3-4."
+      }
+    ]
+  },
+  "CORE-000846/negative/01": {
+    "basis": "Validation!A2:F7 identifies DM worksheet rows 5 and 6. Their original RACE values are MULTIPLE, and for their USUBJIDs the SUPPDM rows 5 and 6 independently give one RACE-prefixed QNAM each (RACE1 and RACEOTH, respectively).",
+    "findings": {
+      "dm.xpt": [
+        {
+          "row_number": 1,
+          "values": {
+            "USUBJID": "CDISC008",
+            "RACE": "MULTIPLE",
+            "$suppdm_race_count": 1
+          }
+        },
+        {
+          "row_number": 2,
+          "values": {
+            "USUBJID": "CDISC009",
+            "RACE": "MULTIPLE",
+            "$suppdm_race_count": 1
+          }
+        }
+      ]
+    }
+  },
+  "CORE-002126/negative/01": {
+    "basis": "The replacement Define has VL.RSCAT ItemRefs IT.RS.RSCAT.CC then IT.RS.RSCAT.ONC. The CC item has direct codelist Alias nci:ExtCodeID C118971 and applies where RSTESTCD is IN HAMD101,HAMD102. In rs.xpt rows 5 and 8 those tests hold and RSEVAL is PERSON A/PERSON B, while Validation!A2:F3 identifies exactly those physical rows and values.",
+    "covers_input_corrections": [
+      {
+        "path": "upstream/sdtm_rules/CORE-002126/negative/01/data/define.xml",
+        "location": "ItemDef IT.DM.RACE, line 6765",
+        "before": "two identical definitions",
+        "after": "one definition",
+        "reason": "Remove only the byte-identical second ItemDef; retain its OID and all references"
+      }
+    ],
+    "findings": {
+      "rs.xpt": [
+        {
+          "row_number": 1,
+          "variable_name": "RSCAT",
+          "values": {
+            "RSEVAL": "PERSON A"
+          }
+        },
+        {
+          "row_number": 4,
+          "variable_name": "RSCAT",
+          "values": {
+            "RSEVAL": "PERSON B"
+          }
+        }
+      ]
+    }
+  },
+  "CORE-002127/negative/01": {
+    "basis": "The replacement Define has VL.RSCAT ItemRefs IT.RS.RSCAT.CC then IT.RS.RSCAT.ONC. The CC item has direct codelist Alias nci:ExtCodeID C118971 and applies where RSTESTCD is IN HAMD101,HAMD102. In rs.xpt rows 5 and 8 those tests hold and RSEVALID is ABC/DEF, while Validation!A2:F3 identifies exactly those physical rows and values.",
+    "covers_input_corrections": [
+      {
+        "path": "upstream/sdtm_rules/CORE-002127/negative/01/data/define.xml",
+        "location": "ItemDef IT.DM.RACE, line 6765",
+        "before": "two identical definitions",
+        "after": "one definition",
+        "reason": "Remove only the byte-identical second ItemDef; retain its OID and all references"
+      }
+    ],
+    "findings": {
+      "rs.xpt": [
+        {
+          "row_number": 1,
+          "variable_name": "RSCAT",
+          "values": {
+            "RSEVALID": "ABC"
+          }
+        },
+        {
+          "row_number": 4,
+          "variable_name": "RSCAT",
+          "values": {
+            "RSEVALID": "DEF"
+          }
+        }
+      ]
+    }
+  },
+  "CORE-000737/negative/01": {
+    "basis": "The replacement workbook turns the two absent TSVAL cells into present empty text at rows 32 (SDTMVER) and 33 (SDTIGVER). Independently scanning that workbook gives every required TSPARMCD except FDATCHSP, so the minus result is [FDATCHSP]; only SDTMVER and SDTIGVER are required parameters with empty TSVAL, so the sorted distinct/intersect result is [SDTIGVER, SDTMVER]. Validation rows 2-3 annotate exactly those two dataset outputs.",
+    "findings": {
+      "ts.xpt": [
+        {
+          "failing_row_numbers": [],
+          "values": {
+            "$FDAdesired_missing_tsparmcds": {
+              "value": [
+                "FDATCHSP"
+              ],
+              "source_input_index": 0
+            },
+            "$FDAdesired_empty_tsparmcds": {
+              "value": [
+                "SDTIGVER",
+                "SDTMVER"
+              ],
+              "source_input_index": 0
+            }
+          }
+        }
+      ]
+    },
+    "covers_input_corrections": [
+      {
+        "path": "upstream/sdtm_rules/CORE-000737/negative/01/data/CORE-000737-negative-01.xlsx",
+        "location": "ts.xpt!G32, ts.xpt!G33",
+        "before": "upstream file",
+        "after": "replacement file (2 documented edits)",
+        "reason": "Pinned upstream Excel conversion passes a missing Char cell as empty text. Rows 32 (SDTMVER) and 33 (SDTIGVER) have no G (TSVAL) cell in the original; the corrected workbook inserts cells that parse as empty text."
+      }
+    ]
+  },
+  "CORE-000737/negative/03": {
+    "basis": "The replacement workbook turns the absent TITLE TSVAL cell at row 41 into present empty text. Independently scanning that workbook finds every required TSPARMCD present, so the minus result is the empty list; TITLE is the only required parameter with empty TSVAL, so the distinct/intersect result is [TITLE]. Validation rows 2-3 annotate the corresponding dataset outputs, with the upstream null spelling for the empty minus list treated as fixture annotation shorthand rather than the typed result.",
+    "findings": {
+      "ts.xpt": [
+        {
+          "failing_row_numbers": [],
+          "values": {
+            "$FDAdesired_missing_tsparmcds": {
+              "value": [],
+              "source_input_index": 0
+            },
+            "$FDAdesired_empty_tsparmcds": {
+              "value": [
+                "TITLE"
+              ],
+              "source_input_index": 0
+            }
+          }
+        }
+      ]
+    },
+    "covers_input_corrections": [
+      {
+        "path": "upstream/sdtm_rules/CORE-000737/negative/03/data/CORE-000737-negative-03.xlsx",
+        "location": "ts.xpt!G41",
+        "before": null,
+        "after": "",
+        "reason": "Pinned upstream Excel conversion passes a missing Char cell as empty text. Row 41 (TITLE) has no G (TSVAL) cell in the original; the corrected workbook inserts a cell that parses as empty text."
+      }
+    ]
+  },
+  "CORE-001080/negative/01": {
+    "basis": "The replacement Library rows declare the SDTM CT packages required by the TS rows. Independently applying the documented dynamic row-keyed CT lookup uses each row TSVCDVER to select the corresponding package, collects Term CCODE conceptIds, and evaluates the CDISC/CDISC CT guard: exactly physical data rows 3, 16, and 51 fail with TSVALCD C00001/C00002/C205490 and the annotated TSPARMCD, TSVCDVER, and TSVCDREF values. All other rows either have a listed conceptId or do not enter the guarded comparison.",
+    "findings": {
+      "ts.xpt": [
+        {
+          "row_number": 3,
+          "values": {
+            "TSVALCD": "C00001",
+            "TSPARMCD": "ADDON",
+            "TSVCDVER": "2025-03-28",
+            "TSVCDREF": "CDISC"
+          }
+        },
+        {
+          "row_number": 16,
+          "values": {
+            "TSVALCD": "C00002",
+            "TSPARMCD": "HLTSUBJI",
+            "TSVCDVER": "2025-03-28",
+            "TSVCDREF": "CDISC CT"
+          }
+        },
+        {
+          "row_number": 51,
+          "values": {
+            "TSVALCD": "C205490",
+            "TSPARMCD": "RACEC",
+            "TSVCDVER": "2024-09-27",
+            "TSVCDREF": "CDISC CT"
+          }
+        }
+      ]
+    },
+    "covers_input_corrections": [
+      {
+        "path": "upstream/sdtm_rules/CORE-001080/negative/01/data/unit-test-coreid-CG0288-negative 1.xlsx",
+        "location": "Library row 3, Library row 4",
+        "before": "upstream file",
+        "after": "replacement file (2 documented edits)",
+        "reason": "The Excel guide requires CT packages from the row-specific CT reference; TSVCDREF CDISC/CDISC CT and TSVCDVER specify this SDTM CT release. The original Library sheet declares only sdtmig 3-3."
+      }
+    ]
+  },
+  "CORE-002051/negative/01": {
+    "basis": "The replacement Library row declares sdtmct 2025-03-28, the release specified by the FDATCHSP rows. Independently reading codelist C160926 in that package gives 20 Term Signification values; neither physical data row 1 value Study Data Technical Conformance Guide v4.2.0 nor row 2 value Fake Guide Doc is among them. The existing independent strict evaluator derives exactly those two Record findings from the corrected input, so no copied finding projection is needed.",
+    "covers_input_corrections": [
+      {
+        "path": "upstream/sdtm_rules/CORE-002051/negative/01/data/CORE-002051-negative-01.xlsx",
+        "location": "Library row 3",
+        "before": null,
+        "after": {
+          "A": "sdtmct",
+          "B": "2025-03-28"
+        },
+        "reason": "FDATCHSP rows specify this release in TSVCDVER and the rule requires SDTM codelist C160926. The original Library sheet declares only sdtmig 3-4."
+      }
+    ]
+  },
+  "CORE-002124/negative/01": {
+    "basis": "In the replacement Define, ItemDef IT.RS.RSCAT references CodeList CL.CCCAT, whose nci:ExtCodeID Alias is C118971. Thus the scalar define_variable_metadata leaf is true. Independently inspecting rs.xpt shows output variable RSEVAL present with PERSON A in both data rows, so the Dataset finding projects value PERSON A with contributions from physical rows 1 and 2. Validation row 2 annotates exactly that present-variable evidence.",
+    "findings": {
+      "rs.xpt": [
+        {
+          "failing_row_numbers": [],
+          "values": {
+            "RSEVAL": {
+              "value": "PERSON A",
+              "contributions": [
+                {
+                  "value": "PERSON A",
+                  "row_numbers": [
+                    1,
+                    2
+                  ]
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "covers_input_corrections": [
+      {
+        "path": "upstream/sdtm_rules/CORE-002124/negative/01/data/define.xml",
+        "location": "ItemDef IT.DM.RACE, line 6732",
+        "before": "two identical definitions",
+        "after": "one definition",
+        "reason": "Remove only the byte-identical second ItemDef; retain its OID and all references"
+      }
+    ]
+  },
+  "CORE-002125/negative/01": {
+    "basis": "In the replacement Define, ItemDef IT.RS.RSCAT references CodeList CL.CCCAT, whose nci:ExtCodeID Alias is C118971. Thus the scalar define_variable_metadata leaf is true. Independently inspecting rs.xpt shows output variable RSEVALID present with PERSON A in both data rows, so the Dataset finding projects value PERSON A with contributions from physical rows 1 and 2. Validation row 2 annotates exactly that present-variable evidence.",
+    "findings": {
+      "rs.xpt": [
+        {
+          "failing_row_numbers": [],
+          "values": {
+            "RSEVALID": {
+              "value": "PERSON A",
+              "contributions": [
+                {
+                  "value": "PERSON A",
+                  "row_numbers": [
+                    1,
+                    2
+                  ]
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "covers_input_corrections": [
+      {
+        "path": "upstream/sdtm_rules/CORE-002125/negative/01/data/define.xml",
+        "location": "ItemDef IT.DM.RACE, line 6732",
+        "before": "two identical definitions",
+        "after": "one definition",
+        "reason": "Remove only the byte-identical second ItemDef; retain its OID and all references"
+      }
+    ]
+  },
+  "CORE-002023/negative/01": {
+    "basis": "The replacement Define restores exactly the four referenced structural CE ItemDefs. The corrected Define is complete enough for the existing independent domain-presence comparison; the correction itself changes only reference completeness, not workbook data or annotations.",
+    "covers_input_corrections": [
+      {
+        "path": "upstream/sdtm_rules/CORE-002023/negative/01/data/define.xml",
+        "location": "ItemGroupDef IG.CE trailing structural ItemRefs",
+        "before": "ItemDefs IT.CE.STUDYID, IT.CE.DOMAIN, IT.CE.USUBJID, IT.CE.CESEQ absent",
+        "after": "the four referenced ItemDefs present",
+        "reason": "The CE ItemGroupDef references the four structural variables STUDYID, DOMAIN, USUBJID, and CESEQ, but their ItemDef definitions were omitted. Restore only those definitions using the same structure as the corresponding definitions elsewhere in the same define.xml."
+      }
+    ]
+  },
+  "CORE-002025/negative/01": {
+    "basis": "The replacement Define restores exactly the four referenced structural EG ItemDefs. The corrected Define is complete enough for the existing independent domain-presence comparison; the correction itself changes only reference completeness, not workbook data or annotations.",
+    "covers_input_corrections": [
+      {
+        "path": "upstream/sdtm_rules/CORE-002025/negative/01/data/define.xml",
+        "location": "ItemGroupDef IG.EG trailing structural ItemRefs",
+        "before": "ItemDefs IT.EG.STUDYID, IT.EG.DOMAIN, IT.EG.USUBJID, IT.EG.EGSEQ absent",
+        "after": "the four referenced ItemDefs present",
+        "reason": "The EG ItemGroupDef references the four structural variables STUDYID, DOMAIN, USUBJID, and EGSEQ, but their ItemDef definitions were omitted. Restore only those definitions using the same structure as the corresponding definitions elsewhere in the same define.xml."
+      }
+    ]
+  },
+  "CORE-002027/negative/01": {
+    "basis": "The replacement Define restores exactly the four referenced structural PC ItemDefs. The corrected Define is complete enough for the existing independent domain-presence comparison; the correction itself changes only reference completeness, not workbook data or annotations.",
+    "covers_input_corrections": [
+      {
+        "path": "upstream/sdtm_rules/CORE-002027/negative/01/data/define.xml",
+        "location": "ItemGroupDef IG.PC trailing structural ItemRefs",
+        "before": "ItemDefs IT.PC.STUDYID, IT.PC.DOMAIN, IT.PC.USUBJID, IT.PC.PCSEQ absent",
+        "after": "the four referenced ItemDefs present",
+        "reason": "The PC ItemGroupDef references the four structural variables STUDYID, DOMAIN, USUBJID, and PCSEQ, but their ItemDef definitions were omitted. Restore only those definitions using the same structure as the corresponding definitions elsewhere in the same define.xml."
+      }
+    ]
+  },
+  "CORE-002028/negative/01": {
+    "basis": "The replacement Define restores exactly the four referenced structural PP ItemDefs. The corrected Define is complete enough for the existing independent domain-presence comparison; the correction itself changes only reference completeness, not workbook data or annotations.",
+    "covers_input_corrections": [
+      {
+        "path": "upstream/sdtm_rules/CORE-002028/negative/01/data/define.xml",
+        "location": "ItemGroupDef IG.PP trailing structural ItemRefs",
+        "before": "ItemDefs IT.PP.STUDYID, IT.PP.DOMAIN, IT.PP.USUBJID, IT.PP.PPSEQ absent",
+        "after": "the four referenced ItemDefs present",
+        "reason": "The PP ItemGroupDef references the four structural variables STUDYID, DOMAIN, USUBJID, and PPSEQ, but their ItemDef definitions were omitted. Restore only those definitions using the same structure as the corresponding definitions elsewhere in the same define.xml."
+      }
+    ]
+  },
+  "CORE-000726/negative/01": {
+    "basis": "The replacement Define removes only the byte-identical duplicate ItemDef IT.DM.RACE while retaining its OID and references. The corrected Define is complete enough for independent ItemRef-order reconstruction; the correction does not alter workbook data or validation annotations.",
+    "covers_input_corrections": [
+      {
+        "path": "upstream/sdtm_rules/CORE-000726/negative/01/data/define.xml",
+        "location": "ItemDef IT.DM.RACE, line 6725",
+        "before": "two identical definitions",
+        "after": "one definition",
+        "reason": "Remove only the byte-identical second ItemDef; retain its OID and all references"
+      }
+    ]
+  },
+  "CORE-000726/negative/02": {
+    "basis": "The replacement Define removes only the byte-identical duplicate ItemDef IT.DM.RACE while retaining its OID and references. The corrected Define is complete enough for independent ItemRef-order reconstruction; the correction does not alter workbook data or validation annotations.",
+    "covers_input_corrections": [
+      {
+        "path": "upstream/sdtm_rules/CORE-000726/negative/02/data/define.xml",
+        "location": "ItemDef IT.DM.RACE, line 6725",
+        "before": "two identical definitions",
+        "after": "one definition",
+        "reason": "Remove only the byte-identical second ItemDef; retain its OID and all references"
+      }
+    ]
+  },
+  "CORE-002093/negative/01": {
+    "basis": "The replacement Define removes only the byte-identical duplicate ItemDef IT.DM.RACE while retaining its OID and references. The corrected Define is complete enough for independent ItemRef-order reconstruction; the correction does not alter workbook data or validation annotations.",
+    "covers_input_corrections": [
+      {
+        "path": "upstream/sdtm_rules/CORE-002093/negative/01/data/define.xml",
+        "location": "ItemDef IT.DM.RACE, line 6725",
+        "before": "two identical definitions",
+        "after": "one definition",
+        "reason": "Remove only the byte-identical second ItemDef; retain its OID and all references"
+      }
+    ]
+  },
+  "CORE-002097/negative/01": {
+    "basis": "The corrected dm.xpt worksheet row 7 has USUBJID CDISC010, so its CRACE=Haitian supplemental row joins that subject. Independently, the three published groups identify dm.xpt rows 5, 6, and 7 with the corresponding SUPPDM CRACE values and RACE values exactly as Validation rows 2-7 annotate.",
+    "covers_input_corrections": [
+      {
+        "path": "upstream/sdtm_rules/CORE-002097/negative/01/data/CORE-002097-negative-01.xlsx",
+        "location": "dm.xpt!C7",
+        "before": "CDISC009",
+        "after": "CDISC010",
+        "reason": "dm.xpt worksheet row 7 duplicated USUBJID CDISC009, while the corresponding SUPPDM rows use CDISC010. Correcting only that USUBJID makes the parent record join the intended supplemental rows and the published Validation annotations."
+      }
+    ]
+  },
+  "CORE-000786/negative/01": {
+    "basis": "The corrected ti.xpt data rows declare DOMAIN=TI. The table therefore enters the TI scope; IECAT is absent and IESCAT is present exactly as the two schema annotations state.",
+    "covers_input_corrections": [
+      {
+        "path": "upstream/sdtm_rules/CORE-000786/negative/01/data/unit-test-coreid-CG0430-negative.xlsx",
+        "location": "ti.xpt!B5, ti.xpt!B6, ti.xpt!B7",
+        "before": "upstream file",
+        "after": "replacement file (3 documented edits)",
+        "reason": "ti.xpt is a Trial Inclusion/Exclusion dataset, but every data row declares DOMAIN=PR, leaving the workbook outside the TI scope. Correct only those DOMAIN cells to TI."
+      }
+    ]
+  },
+  "CORE-000778/negative/01": {
+    "basis": "The corrected APDM and APDRUG1EX worksheets carry a Char APID column with non-empty values. They are therefore independent Associated Persons inputs; both dataset names violate the split-name length rule and Validation rows 2-3 annotate exactly those dataset_name outputs.",
+    "covers_input_corrections": [
+      {
+        "path": "upstream/sdtm_rules/CORE-000778/negative/01/data/unit-test-coreid-CG0650-negative.xlsx",
+        "location": "apdm.xpt!AB1, apdm.xpt!AB2, apdm.xpt!AB3, apdm.xpt!AB5, apdm.xpt!AB6, apdm.xpt!AB7, apdrug1ex.xpt!S1, apdrug1ex.xpt!S2, apdrug1ex.xpt!S3, apdrug1ex.xpt!S5, apdrug1ex.xpt!S6, apdrug1ex.xpt!S7",
+        "before": "upstream file",
+        "after": "replacement file (12 documented edits)",
+        "reason": "The AP datasets lack the APID column required to classify them as Associated Persons inputs. Append a Char APID column with non-empty values to both sheets; no existing cell changes."
+      }
+    ]
+  }
+}
