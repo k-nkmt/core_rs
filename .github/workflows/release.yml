@@ -1,0 +1,223 @@
+# Release pipeline for the `core-rs` CLI binaries and the `core_rs` Python
+# package.
+#
+# One-time setup required before the first tag:
+#   Configure a PyPI Trusted Publisher for this workflow and a GitHub
+#   Actions `pypi` environment.
+
+name: Release
+
+on:
+  push:
+    tags:
+      - 'v*'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify-version:
+    name: Verify version consistency
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check manifest versions
+        shell: bash
+        run: |
+          set -euo pipefail
+          manifest_version() {
+            sed -n 's/^version = "\(.*\)"/\1/p' "$1" | head -n 1
+          }
+          PYPROJECT_VERSION=$(sed -n 's/^version = "\(.*\)"/\1/p' pyproject.toml | head -n 1)
+          VERSIONS="$PYPROJECT_VERSION"
+          for manifest in Cargo.toml python/Cargo.toml crates/core_rs_io/Cargo.toml crates/core_rs_cli/Cargo.toml; do
+            VERSIONS="$VERSIONS $(manifest_version "$manifest")"
+          done
+          UNIQUE=$(echo "$VERSIONS" | tr ' ' '\n' | sort -u | wc -l | tr -d ' ')
+          echo "Manifest versions: $VERSIONS"
+          if [[ "$UNIQUE" != "1" ]]; then
+            echo "::error::Manifest versions disagree: $VERSIONS"
+            exit 1
+          fi
+          if [[ "${{ github.event_name }}" == "push" && "${{ github.ref }}" == refs/tags/v* ]]; then
+            TAG_VERSION="${GITHUB_REF_NAME#v}"
+            if [[ "$TAG_VERSION" != "$PYPROJECT_VERSION" ]]; then
+              echo "::error::Tag version $TAG_VERSION does not match manifest version $PYPROJECT_VERSION"
+              exit 1
+            fi
+            echo "Tag $TAG_VERSION matches all manifests."
+          else
+            echo "All 5 manifests agree on $PYPROJECT_VERSION."
+          fi
+
+  cli-build:
+    name: CLI ${{ matrix.target }}
+    needs: verify-version
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - target: x86_64-pc-windows-msvc
+            os: windows-latest
+            archive: zip
+            binary: core-rs.exe
+          - target: aarch64-apple-darwin
+            os: macos-14
+            archive: tar.gz
+            binary: core-rs
+          - target: x86_64-unknown-linux-gnu
+            os: ubuntu-latest
+            archive: tar.gz
+            binary: core-rs
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Rust toolchain from rust-toolchain.toml
+        shell: bash
+        run: rustup target add "${{ matrix.target }}"
+      - uses: Swatinem/rust-cache@v2
+      - name: Install NASM (aws-lc-rs)
+        if: runner.os == 'Windows'
+        shell: pwsh
+        run: |
+          choco install nasm --no-progress
+          echo "C:\Program Files\NASM" >> $env:GITHUB_PATH
+      - name: Build core-rs
+        run: cargo build --release --locked -p core_rs_cli --bin core-rs --target ${{ matrix.target }}
+      - name: Package tar.gz archive
+        if: matrix.archive == 'tar.gz'
+        shell: bash
+        run: |
+          TAG="${GITHUB_REF_NAME}"
+          if [[ "${{ github.event_name }}" != "push" || -z "$TAG" || "$TAG" != v* ]]; then
+            TAG="v0.0.0-dev"
+          fi
+          mkdir -p "staging/$TAG"
+          cp "target/${{ matrix.target }}/release/${{ matrix.binary }}" "staging/$TAG/core-rs"
+          cp LICENSE THIRD_PARTY_NOTICES.yml "staging/$TAG/"
+          tar -czf "core-rs-${TAG}-${{ matrix.target }}.tar.gz" -C "staging/$TAG" core-rs LICENSE THIRD_PARTY_NOTICES.yml
+      - name: Package zip archive
+        if: matrix.archive == 'zip'
+        shell: pwsh
+        run: |
+          $TAG = $env:GITHUB_REF_NAME
+          if ("${{ github.event_name }}" -ne "push" -or -not $TAG.StartsWith("v")) {
+            $TAG = "v0.0.0-dev"
+          }
+          New-Item -ItemType Directory -Force -Path "staging/$TAG" | Out-Null
+          Copy-Item "target/${{ matrix.target }}/release/${{ matrix.binary }}" "staging/$TAG/core-rs.exe"
+          Copy-Item "LICENSE","THIRD_PARTY_NOTICES.yml" -Destination "staging/$TAG/"
+          Compress-Archive -Path "staging/$TAG/core-rs.exe","staging/$TAG/LICENSE","staging/$TAG/THIRD_PARTY_NOTICES.yml" -DestinationPath "core-rs-$TAG-${{ matrix.target }}.zip" -Force
+      - name: Resolve artifact name
+        id: artifact
+        shell: bash
+        run: |
+          TAG="${GITHUB_REF_NAME}"
+          if [[ "${{ github.event_name }}" != "push" || -z "$TAG" || "$TAG" != v* ]]; then
+            TAG="v0.0.0-dev"
+          fi
+          echo "name=core-rs-${TAG}-${{ matrix.target }}.${{ matrix.archive }}" >> "$GITHUB_OUTPUT"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: cli-${{ matrix.target }}
+          path: ${{ steps.artifact.outputs.name }}
+          retention-days: 7
+
+  cli-release:
+    name: GitHub Release
+    needs: cli-build
+    if: github.event_name == 'push' && startsWith(github.ref, 'refs/tags/v')
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: cli-*
+          merge-multiple: true
+          path: dist
+      - name: Generate SHA256SUMS
+        run: |
+          cd dist
+          sha256sum core-rs-* > SHA256SUMS
+          cat SHA256SUMS
+      - uses: softprops/action-gh-release@v2
+        with:
+          files: dist/*
+          generate_release_notes: true
+
+  python-wheels:
+    name: Python wheel ${{ matrix.target }}
+    needs: verify-version
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: windows-latest
+            target: x86_64-pc-windows-msvc
+            args: --release --locked --out dist
+          - os: macos-14
+            target: aarch64-apple-darwin
+            args: --release --locked --out dist
+          - os: ubuntu-latest
+            target: x86_64-unknown-linux-gnu
+            manylinux: auto
+            args: --release --locked --out dist
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Rust toolchain from rust-toolchain.toml
+        if: runner.os != 'Linux'
+        shell: bash
+        run: rustup target add "${{ matrix.target }}"
+      - uses: PyO3/maturin-action@v1
+        with:
+          command: build
+          target: ${{ matrix.target }}
+          manylinux: ${{ matrix.manylinux || 'off' }}
+          args: ${{ matrix.args }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: wheels-${{ matrix.target }}
+          path: dist/*.whl
+          retention-days: 7
+
+  python-sdist:
+    name: Python sdist
+    needs: verify-version
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: PyO3/maturin-action@v1
+        with:
+          command: sdist
+          args: --out dist
+      - uses: actions/upload-artifact@v4
+        with:
+          name: python-sdist
+          path: dist/*.tar.gz
+          retention-days: 7
+
+  pypi-publish:
+    name: PyPI publish
+    needs: [python-wheels, python-sdist]
+    if: github.event_name == 'push' && startsWith(github.ref, 'refs/tags/v')
+    runs-on: ubuntu-latest
+    permissions:
+      id-token: write
+    environment:
+      name: pypi
+      url: https://pypi.org/p/core_rs
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: wheels-*
+          merge-multiple: true
+          path: dist
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: python-sdist
+          merge-multiple: true
+          path: dist
+      - uses: pypa/gh-action-pypi-publish@release/v1

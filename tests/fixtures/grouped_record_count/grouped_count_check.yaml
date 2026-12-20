@@ -1,0 +1,47 @@
+Authorities:
+  - Organization: Synthetic
+    Standards:
+      - Name: SDTMIG
+        Version: '3.4'
+Check:
+  all:
+    - name: TSPARMCD
+      operator: equal_to
+      value: INTTYPE
+      value_is_literal: true
+    - name: $STYPE_INTERVENTIONAL
+      operator: greater_than_or_equal_to
+      value: 1
+    - name: TSVAL
+      operator: empty
+Core:
+  Id: SYNTH-GRC-001
+  Status: Draft
+  Version: '1'
+Description: "Synthetic fixture: flag TS records missing a value when a grouped parameter condition holds."
+Executability: Fully Executable
+Operations:
+  - filter:
+      TSPARMCD: STYPE
+      TSVAL: INTERVENTIONAL
+    group:
+      - TSGRPID
+    id: $STYPE_INTERVENTIONAL
+    operator: record_count
+Outcome:
+  Message: TSVAL is empty although a grouped parameter record requires it.
+  Output Variables:
+    - TSGRPID
+    - TSPARMCD
+    - TSVAL
+    - $STYPE_INTERVENTIONAL
+Rule Type: Record Data
+
+Scope:
+  Classes:
+    Include:
+      - TRIAL DESIGN
+  Domains:
+    Include:
+      - TS
+Sensitivity: Record

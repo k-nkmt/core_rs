@@ -1,0 +1,30 @@
+Authorities:
+  - Organization: Synthetic
+    Standards:
+      - Name: SDTMIG
+        Version: '3.4'
+Check:
+  all:
+    - name: --DECOD
+      operator: is_inconsistent_across_dataset
+      value: --TERM
+Core:
+  Id: SYNTH-UNQ-005
+  Status: Draft
+  Version: '1'
+Description: "Synthetic fixture: flag inconsistent coded values for identical verbatim terms."
+Executability: Fully Executable
+Outcome:
+  Message: --DECOD is inconsistent for rows sharing the same --TERM.
+  Output Variables:
+    - --DECOD
+    - --TERM
+Rule Type: Record Data
+Scope:
+  Classes:
+    Include:
+      - EVENTS
+  Domains:
+    Include:
+      - ALL
+Sensitivity: Record

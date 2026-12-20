@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ODM xmlns="http://www.cdisc.org/ns/odm/v1.3" xmlns:def="http://www.cdisc.org/ns/def/v2.1">
+  <!-- harmless comment mentioning DOCTYPE and ENTITY keywords -->
+  <Study OID="S1">
+    <MetaDataVersion OID="M1" def:DefineVersion="2.1.0">
+      <ItemGroupDef OID="IG.AE" Name="AE">
+        <ItemRef ItemOID="IT.AE.AEDUR" OrderNumber="20"/>
+        <ItemRef ItemOID="IT.AE.AETERM" OrderNumber="10"/>
+      </ItemGroupDef>
+      <ItemGroupDef OID="IG.AE2" Name="ae">
+        <ItemRef ItemOID="IT.AE2.AEDUR"/>
+      </ItemGroupDef>
+      <ItemGroupDef OID="IG.DM" Name="DM">
+        <ItemRef ItemOID="IT.DM.DOMAIN"/>
+      </ItemGroupDef>
+      <ItemDef OID="IT.AE.AEDUR" Name="AEDUR">
+        <Description><TranslatedText>Duration &amp; exposure<!-- a comment --></TranslatedText></Description>
+        <def:Origin Type="Collected"/>
+      </ItemDef>
+      <ItemDef OID="IT.AE.AETERM" Name="AETERM">
+        <Description><TranslatedText></TranslatedText></Description>
+      </ItemDef>
+      <ItemDef OID="IT.AE2.AEDUR" Name="AEDUR">
+        <def:Origin/>
+        <def:Origin Type="Derived"/>
+      </ItemDef>
+      <ItemDef OID="IT.DM.DOMAIN" Name="DOMAIN">
+        <Description><TranslatedText>Domain <![CDATA[abbrev]]></TranslatedText></Description>
+        <def:Origin Type="Derived"/>
+      </ItemDef>
+    </MetaDataVersion>
+  </Study>
+</ODM>

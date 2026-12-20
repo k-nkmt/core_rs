@@ -1,0 +1,65 @@
+Authorities:
+  - Organization: Synthetic
+    Standards:
+      - Name: SDTMIG
+        Version: '3.4'
+Check:
+  all:
+    - name: TSPARMCD
+      operator: equal_to
+      value: CTAUG
+      value_is_literal: true
+    - name: TSVAL
+      operator: starts_with
+      value: QT Studies
+      value_is_literal: true
+    - name: TSPARMCD
+      operator: not_contains_all
+      value:
+        - EGBLIND
+        - EGCTMON
+        - EGLEADPR
+        - EGLEADSM
+        - EGRDMETH
+        - EGREPLBL
+        - EGREPLTR
+        - EGTWVALG
+      value_is_literal: true
+Core:
+  Id: SYNTH-TSM-002
+  Status: Draft
+  Version: '1'
+Description: "Synthetic fixture: flag TS datasets for QT studies missing one or more conditional parameters."
+Executability: Fully Executable
+Operations:
+  - id: $distinct_tsparmcds
+    name: TSPARMCD
+    operator: distinct
+  - id: $missing_tsparmcds
+    name:
+      - EGBLIND
+      - EGCTMON
+      - EGLEADPR
+      - EGLEADSM
+      - EGRDMETH
+      - EGREPLBL
+      - EGREPLTR
+      - EGTWVALG
+    operator: minus
+    subtract: $distinct_tsparmcds
+
+Outcome:
+  Message: A conditionally required TSPARMCD for QT studies is not present in TS.
+  Output Variables:
+    - TSPARMCD
+    - TSVAL
+    - $missing_tsparmcds
+Rule Type: Record Data
+Scope:
+  Classes:
+    Include:
+      - TRIAL DESIGN
+  Domains:
+    Include:
+      - TS
+Sensitivity: Record

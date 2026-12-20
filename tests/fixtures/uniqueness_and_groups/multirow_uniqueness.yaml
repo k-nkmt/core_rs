@@ -1,0 +1,37 @@
+Authorities:
+  - Organization: Synthetic
+    Standards:
+      - Name: SDTMIG
+        Version: '3.4'
+Check:
+  all:
+    - name: DSCAT
+      operator: equal_to
+      value: DISPOSITION EVENT
+      value_is_literal: true
+    - name: DSCAT
+      operator: present_on_multiple_rows_within
+      within: USUBJID
+    - name: EPOCH
+      operator: empty
+Core:
+  Id: SYNTH-UNQ-003
+  Status: Draft
+  Version: '1'
+Description: "Synthetic fixture: flag repeated rows of one category within a subject that share the same epoch."
+Executability: Fully Executable
+Outcome:
+  Message: EPOCH is not unique across rows of the same DSCAT within USUBJID.
+  Output Variables:
+    - DSDECOD
+    - DSCAT
+    - EPOCH
+Rule Type: Record Data
+Scope:
+  Classes:
+    Include:
+      - EVENTS
+  Domains:
+    Include:
+      - DS
+Sensitivity: Record

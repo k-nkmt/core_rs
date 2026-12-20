@@ -1,0 +1,45 @@
+Authorities:
+  - Organization: Synthetic
+    Standards:
+      - Name: SDTMIG
+        Version: '3.4'
+Check:
+  all:
+    - name: RDOMAIN
+      operator: exists
+    - name: IDVAR
+      operator: non_empty
+    - name: IDVAR
+      operator: is_not_contained_by
+      value: $rdomain_variables
+Core:
+  Id: SYNTH-COMP-007
+  Status: Draft
+  Version: '1'
+Description: "Synthetic fixture: flag RELREC records whose IDVAR does not name a variable of the referenced dataset."
+Executability: Fully Executable
+Match Datasets:
+  - Child: true
+    Keys:
+      - USUBJID
+    Name: RELREC
+Operations:
+  - domain: RELREC
+    id: $rdomain_variables
+    name: RDOMAIN
+    operator: referenced_domain_variable_names
+Outcome:
+  Message: IDVAR in RELREC is not a variable of the dataset identified by RDOMAIN.
+  Output Variables:
+    - IDVAR
+    - RDOMAIN
+Rule Type: Record Data
+Scope:
+  Classes:
+    Include:
+      - RELATIONSHIP
+  Domains:
+    Include:
+      - RELREC
+  Use Case: INDH, PROD
+Sensitivity: Record

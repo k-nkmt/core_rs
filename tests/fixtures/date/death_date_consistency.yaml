@@ -1,0 +1,61 @@
+Authorities:
+  - Organization: Synthetic
+    Standards:
+      - Name: SDTMIG
+        Version: '3.4'
+Check:
+  all:
+    - name: DSDECOD
+      operator: equal_to
+      value: 'DEATH'
+      value_is_literal: true
+    - any:
+        - name: DSSTDTC
+          operator: date_not_equal_to
+          value: DTHDTC
+        - all:
+            - name: DSSTDTC
+              operator: not_equal_to
+              value: DTHDTC
+            - any:
+                - name: DSSTDTC
+                  operator: not_matches_regex
+                  value: '^\d{4}(-\d{2}(-\d{2}([T ]\d{2}(:\d{2}(:\d{2}(\.\d+)?)?)?(Z|[+-]\d{2}:?\d{2})?)?)?)?$'
+                - name: DTHDTC
+                  operator: not_matches_regex
+                  value: '^\d{4}(-\d{2}(-\d{2}([T ]\d{2}(:\d{2}(:\d{2}(\.\d+)?)?)?(Z|[+-]\d{2}:?\d{2})?)?)?)?$'
+        - all:
+            - name: DTHDTC
+              operator: empty
+            - name: DSSTDTC
+              operator: non_empty
+        - all:
+            - name: DSSTDTC
+              operator: empty
+            - name: DTHDTC
+              operator: non_empty
+Core:
+  Id: SYNTH-DATE-003
+  Status: Draft
+  Version: '1'
+Description: "Synthetic fixture: flag death disposition records whose date disagrees with the death date in DM."
+Executability: Fully Executable
+Match Datasets:
+  - Keys:
+      - USUBJID
+    Name: DM
+Outcome:
+  Message: DSSTDTC of the death record does not equal DTHDTC.
+  Output Variables:
+    - DSDECOD
+    - DSSTDTC
+    - DTHDTC
+Rule Type: Record Data
+Scope:
+  Classes:
+    Include:
+      - EVENTS
+  Domains:
+    Include:
+      - DS
+Sensitivity: Record

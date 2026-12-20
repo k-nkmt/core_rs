@@ -1,0 +1,19 @@
+[package]
+name = "core_rs_python"
+version = "0.1.0"
+edition = "2024"
+publish = false
+license = "AGPL-3.0-or-later"
+
+[lib]
+name = "_core_rs"
+path = "binding.rs"
+doc = false
+crate-type = ["cdylib"]
+
+[dependencies]
+arrow-array = { version = "54", features = ["ffi"] }
+arrow-schema = { version = "54", features = ["ffi"] }
+core_rs = { path = ".." }
+core_rs_io = { path = "../crates/core_rs_io" }
+pyo3 = { version = "0.28", features = ["abi3-py310"] }

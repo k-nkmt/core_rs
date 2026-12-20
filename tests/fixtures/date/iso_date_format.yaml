@@ -1,0 +1,33 @@
+Authorities:
+  - Organization: Synthetic
+    Standards:
+      - Name: SDTMIG
+        Version: '3.4'
+Check:
+  all:
+    - name: TSPARMCD
+      operator: equal_to
+      value: DCUTDTC
+      value_is_literal: true
+    - name: TSVAL
+      operator: invalid_date
+Core:
+  Id: SYNTH-DATE-001
+  Status: Draft
+  Version: '1'
+Description: "Synthetic fixture: flag TS records where the date parameter value is not a valid ISO 8601 date."
+Executability: Fully Executable
+Outcome:
+  Message: TSVAL is not a valid ISO 8601 date for the parameter.
+  Output Variables:
+    - TSPARMCD
+    - TSVAL
+Rule Type: Record Data
+Scope:
+  Classes:
+    Include:
+      - TRIAL DESIGN
+  Domains:
+    Include:
+      - TS
+Sensitivity: Record

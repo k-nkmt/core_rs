@@ -1,0 +1,62 @@
+Authorities:
+  - Organization: Synthetic
+    Standards:
+      - Name: SDTMIG
+        Version: '3.4'
+Check:
+ all: 
+  - any:
+    - name: $fatest_lib_roles
+      operator: contains
+      value: Record Qualifier
+      value_is_literal: true
+    - name: $fatest_lib_roles
+      operator: contains
+      value: Variable Qualifier
+      value_is_literal: true
+    - name: $fatest_lib_roles
+      operator: contains
+      value: Result Qualifier
+      value_is_literal: true
+    - name: $fatest_lib_roles
+      operator: contains
+      value: Grouping Qualifier
+      value_is_literal: true
+    - name: $fatest_lib_roles
+      operator: contains
+      value: Synonym Qualifier
+      value_is_literal: true
+  - name: FATESTCD
+    operator: is_not_substring_of
+    value: $fatest_lib_names
+Core:
+  Id: SYNTH-COMP-018
+  Status: Draft
+  Version: '1'
+Description: "Synthetic fixture: flag test and testcd variable pairs whose library roles are inconsistent."
+Executability: Partially Executable - Possible Underreporting
+Operations:
+  - id: $fatest_lib_roles
+    operator: label_referenced_variable_metadata
+    name: FATEST
+    attribute_name: role
+  - id: $fatest_lib_names
+    operator: label_referenced_variable_metadata
+    name: FATEST
+    attribute_name: name
+Outcome:
+  Message: FATEST and FATESTCD do not carry consistent library roles.
+  Output Variables:
+    - FATEST
+    - FATESTCD
+    - $fatest_lib_names
+    - $fatest_lib_roles
+Rule Type: Record Data
+Scope:
+  Classes:
+    Include:
+      - FINDINGS ABOUT
+  Domains:
+    Include:
+      - FA
+Sensitivity: Record

@@ -1,0 +1,50 @@
+Authorities:
+  - Organization: Synthetic
+    Standards:
+      - Name: SDTMIG
+        Version: '3.4'
+Check:
+  all:
+    - name: DTHFL
+      operator: equal_to
+      value: 'Y'
+      value_is_literal: true
+    - name: $ae_fatal_death_count
+      operator: equal_to
+      value: 0
+Core:
+  Status: Draft
+  Version: '1'
+  Id: SYNTH-COMP-009
+Description: "Synthetic fixture: flag subjects marked as dead in DM without a matching fatal AE record."
+Executability: Fully Executable
+Grouping_Variables:
+  - USUBJID
+Match Datasets:
+  - Keys:
+      - USUBJID
+    Name: DM
+Operations:
+  - domain: AE
+    filter:
+      AEOUT: FATAL
+      AESDTH: 'Y'
+    group:
+      - USUBJID
+    id: $ae_fatal_death_count
+    name: AEOUT
+    operator: record_count
+Outcome:
+  Message: DTHFL is 'Y' in DM but no AE record with AESDTH = 'Y' and AEOUT = 'FATAL' exists for the subject.
+  Output Variables:
+    - $ae_fatal_death_count
+    - DTHFL
+Rule Type: Record Data
+Scope:
+  Classes:
+    Include:
+      - EVENTS
+  Domains:
+    Include:
+      - AE
+Sensitivity: Group

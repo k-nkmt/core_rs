@@ -1,0 +1,36 @@
+Authorities:
+  - Organization: Synthetic
+    Standards:
+      - Name: SDTMIG
+        Version: '3.4'
+Check:
+  any:
+    - name: file_tag_name
+      operator: not_contains_all
+      value:
+        - "data-tabulation-dataset-sdtm"
+      value_is_literal: true
+    - name: file_tag_name
+      operator: not_contains_all
+      value:
+        - "data-tabulation-data-definition"
+      value_is_literal: true
+Core:
+  Id: SYNTH-COMP-016
+  Status: Draft
+  Version: '1'
+Description: "Synthetic fixture: flag a submission whose STF lacks the required file tags."
+Executability: Fully Executable
+Outcome:
+  Message: The required STF file tags are not present.
+  Output Variables:
+    - study_id
+Rule Type: STF Metadata Check
+Scope:
+  Classes:
+    Include:
+      - ALL
+  Domains:
+    Include:
+      - ALL
+Sensitivity: Study

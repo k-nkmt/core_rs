@@ -1,0 +1,47 @@
+Authorities:
+  - Organization: Synthetic
+    Standards:
+      - Name: SDTMIG
+        Version: '3.4'
+Check:
+  all:
+    - name: MBTESTCD
+      operator: equal_to
+      value: 'ORGANISM'
+      value_is_literal: true
+    - name: MBSTRESC
+      operator: not_equal_to_case_insensitive
+      value: 'NO GROWTH'
+      value_is_literal: true
+    - name: MBMETHOD
+      operator: not_equal_to_case_insensitive
+      value: 'GRAM STAIN'
+      value_is_literal: true
+    - any:
+        - name: MBRESCAT
+          operator: empty
+        - name: MBRESCAT
+          operator: not_exists
+
+Core:
+  Id: SYNTH-STR-001
+  Status: Draft
+  Version: '1'
+Description: "Synthetic fixture: flag records missing a required categorization under a case-insensitive text comparison."
+Executability: Fully Executable
+Outcome:
+  Message: MBRESCAT is empty although MBSTRESC does not match the expected text ignoring case.
+  Output Variables:
+    - MBTESTCD
+    - MBSTRESC
+    - MBMETHOD
+    - MBRESCAT
+Rule Type: Record Data
+Scope:
+  Classes:
+    Include:
+      - FINDINGS
+  Domains:
+    Include:
+      - MB
+Sensitivity: Record

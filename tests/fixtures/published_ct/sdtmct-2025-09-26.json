@@ -1,0 +1,51 @@
+{
+  "version": "2025-09-26",
+  "codelists": [
+    {
+      "conceptId": "C66734",
+      "definition": "CDISC SDTM Submission Domain Abbreviation Terminology",
+      "extensible": "true",
+      "name": "SDTM Domain Abbreviation",
+      "preferredTerm": "CDISC SDTM Submission Domain Abbreviation Terminology",
+      "submissionValue": "DOMAIN",
+      "synonyms": ["Domain Abbreviation"],
+      "terms": [
+        {
+          "conceptId": "C49563",
+          "definition": "A two-letter prefix used to denote ADaM-compliant analysis datasets used for statistical analysis and reporting by the sponsor. These are submitted in addition to the data tabulation datasets.",
+          "preferredTerm": "Analysis Dataset Domain",
+          "submissionValue": "AD",
+          "synonyms": ["Analysis Dataset"],
+          "extensible": true
+        }
+      ]
+    },
+    {
+      "conceptId": "C66742",
+      "definition": "CDISC SDTM No Yes Response Terminology",
+      "extensible": "false",
+      "name": "No Yes Response",
+      "preferredTerm": "CDISC SDTM No Yes Response Terminology",
+      "submissionValue": "NY",
+      "synonyms": ["No Yes Response"],
+      "terms": [
+        {
+          "conceptId": "C49487",
+          "definition": "The negative response.",
+          "preferredTerm": "No",
+          "submissionValue": "N",
+          "synonyms": ["No"],
+          "extensible": false
+        },
+        {
+          "conceptId": "C49488",
+          "definition": "The affirmative response.",
+          "preferredTerm": "Yes",
+          "submissionValue": "Y",
+          "synonyms": ["Yes"],
+          "extensible": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+Authorities:
+  - Organization: Synthetic
+    Standards:
+      - Name: SDTMIG
+        Version: '3.4'
+Check:
+  all:
+    - name: PPCAT
+      operator: non_empty
+    - name: RELREC.PCRFTDTC
+      operator: non_empty
+    - name: PPRFTDTC
+      operator: equal_to
+      value: RELREC.PCRFTDTC
+    - name: PPCAT
+      operator: not_equal_to
+      value: RELREC.PCTEST
+Core:
+  Id: SYNTH-COMP-006
+  Status: Draft
+  Version: '1'
+Description: "Synthetic fixture: flag PP records whose parameter category is inconsistent with the related PC test name."
+Executability: Partially Executable - Possible Underreporting
+Match Datasets:
+  - Name: RELREC
+    Wildcard: PC
+Outcome:
+  Message: PPCAT does not match the PCTEST of the related PC record.
+  Output Variables:
+    - PPCAT
+    - PPRFTDTC
+    - RELREC.PCRFTDTC
+    - RELREC.PCTEST
+Sensitivity: Record
+Rule Type: Record Data
+Scope:
+  Classes:
+    Include:
+      - FINDINGS
+  Domains:
+    Include:
+      - PP

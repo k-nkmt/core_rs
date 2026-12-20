@@ -1,0 +1,47 @@
+Authorities:
+  - Organization: Synthetic
+    Standards:
+      - Name: SDTMIG
+        Version: '3.4'
+Check:
+  all:
+    - name: --DY
+      operator: non_empty
+    - name: --DTC
+      operator: is_complete_date
+    - name: RFSTDTC
+      operator: is_complete_date
+    - name: --DY # checking failure criteria
+      operator: not_equal_to
+      value: $value_dy_algorithm # this is created in the operations statement that follows
+Core:
+  Id: SYNTH-COMP-001
+  Status: Draft
+  Version: '1'
+Description: "Synthetic fixture: flag records whose study-day value disagrees with the computed day arithmetic."
+Executability: Fully Executable
+Match Datasets:
+  - Keys:
+      - USUBJID
+    Name: DM
+Operations:
+  - id: $value_dy_algorithm
+    name: --DTC
+    operator: dy
+Outcome:
+  Message: --DY does not match the study day computed from --DTC and RFSTDTC.
+  Output Variables:
+    - $value_dy_algorithm
+    - --DY
+    - --DTC
+    - RFSTDTC
+Rule Type: Record Data
+Scope:
+  Classes:
+    Include:
+      - ALL
+  Domains:
+    Include:
+      - ALL
+  Use Case: NONCLIN, INDH, PROD
+Sensitivity: Record

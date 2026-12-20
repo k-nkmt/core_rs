@@ -1,0 +1,30 @@
+Authorities:
+  - Organization: Synthetic
+    Standards:
+      - Name: SDTMIG
+        Version: '3.4'
+Check:
+  all:
+    - name: MHCAT
+      operator: non_empty
+    - name: MHCAT
+      operator: has_same_values
+Core:
+  Id: SYNTH-UNQ-004
+  Status: Draft
+  Version: '1'
+Description: "Synthetic fixture: flag category columns populated with one identical value on every record."
+Executability: Fully Executable
+Outcome:
+  Message: MHCAT has the same value on every record.
+  Output Variables:
+    - MHCAT
+Rule Type: Record Data
+Scope:
+  Classes:
+    Include:
+      - EVENTS
+  Domains:
+    Include:
+      - MH
+Sensitivity: Dataset

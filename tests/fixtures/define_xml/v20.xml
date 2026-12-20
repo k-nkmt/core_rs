@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ODM xmlns="http://www.cdisc.org/ns/odm/v1.3" xmlns:d="http://www.cdisc.org/ns/def/v2.0">
+  <Study OID="SV">
+    <MetaDataVersion OID="MV" d:DefineVersion="2.0">
+      <ItemGroupDef OID="IG.LB" Name="LB">
+        <ItemRef ItemOID="IT.LB.LBORRES"/>
+        <ItemRef ItemOID="IT.LB.LBTEST"/>
+      </ItemGroupDef>
+      <ItemDef OID="IT.LB.LBORRES" Name="LBORRES">
+        <Description><TranslatedText>Result</TranslatedText></Description>
+        <d:Origin Type="CRF"/>
+      </ItemDef>
+      <ItemDef OID="IT.LB.LBTEST" Name="LBTEST">
+        <d:Origin Type="Predecessor"/>
+      </ItemDef>
+    </MetaDataVersion>
+  </Study>
+</ODM>

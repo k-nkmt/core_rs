@@ -1,0 +1,39 @@
+Authorities:
+  - Organization: Synthetic
+    Standards:
+      - Name: SDTMIG
+        Version: '3.4'
+Check:
+  all:
+    - name: $missing_trial_design_domains
+      operator: non_empty
+Core:
+  Id: SYNTH-COMP-010
+  Status: Draft
+  Version: '1'
+Description: "Synthetic fixture: flag a submission missing one or more required Trial Design datasets."
+Executability: Partially Executable - Possible Overreporting
+Outcome:
+  Message: At least one expected Trial Design dataset is not present in the submission.
+  Output Variables:
+    - $missing_trial_design_domains
+Rule Type: Record Data
+Operations:
+  - operator: standard_domains
+    id: $trial_design_domains
+    domain_class: 'TRIAL DESIGN'
+  - operator: dataset_names
+    id: $dataset_names
+  - operator: minus
+    id: $missing_trial_design_domains
+    name: $trial_design_domains
+    subtract: $dataset_names
+    case_sensitive: False
+Scope:
+  Classes:
+    Include:
+      - ALL
+  Domains:
+    Include:
+      - ALL
+Sensitivity: Study

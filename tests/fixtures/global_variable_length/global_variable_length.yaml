@@ -1,0 +1,74 @@
+Authorities:
+  - Organization: Synthetic
+    Standards:
+      - Name: SDTMIG
+        Version: '3.4'
+Check:
+  any:
+    - name: $global_max_variable_length
+      operator: not_equal_to
+      value: $global_min_variable_length
+    - all:
+        - name: variable_data_type
+          operator: equal_to
+          value: Char
+          value_is_literal: true
+        - name: $max_variable_value_length
+          operator: greater_than
+          value: 0
+        - name: variable_length
+          operator: not_equal_to
+          value: $max_variable_value_length
+    - all:
+        - name: variable_data_type
+          operator: equal_to
+          value: Char
+          value_is_literal: true
+        - any:
+            - name: $max_variable_value_length
+              operator: equal_to
+              value: 0
+            - name: $max_variable_value_length
+              operator: empty
+        - name: variable_length
+          operator: not_equal_to
+          value: 1
+Core:
+  Id: SYNTH-GVL-001
+  Status: Draft
+  Version: '1'
+Description: "Synthetic fixture: flag variables whose length differs across datasets or exceeds the longest submitted value."
+Executability: Fully Executable
+Operations:
+  - id: $max_variable_value_length
+    name: variable_name
+    operator: max_variable_value_length
+  - id: $global_max_variable_length
+    name: variable_name
+    operator: global_max_variable_length
+  - id: $global_min_variable_length
+    name: variable_name
+    operator: global_min_variable_length
+  - id: $domain_label
+    name: domain_label
+    operator: domain_label
+Outcome:
+  Message: Variable length differs across datasets or exceeds the maximum submitted value length.
+  Output Variables:
+    - variable_name
+    - $max_variable_value_length
+    - $global_min_variable_length
+    - $global_max_variable_length
+Rule Type: Global Value Check with Variable Metadata
+Scope:
+  Classes:
+    Include:
+      - ALL
+  Domains:
+    Exclude:
+      - SUPP--
+Sensitivity: Group
+Grouping_Variables:
+  - variable_name
+  - dataset_name
+  - filter_by_dataset

@@ -1,0 +1,45 @@
+Authorities:
+  - Organization: Synthetic
+    Standards:
+      - Name: SDTMIG
+        Version: '3.4'
+Check:
+  all:
+    - name: TIVERS
+      operator: exists
+    - name: TIVERS
+      operator: empty
+    - operator: greater_than
+      name: $max_count_ietestcd
+      value: 1
+Core:
+  Id: SYNTH-COMP-015
+  Status: Draft
+  Version: '1'
+Description: "Synthetic fixture: flag TI datasets where a criterion identifier occurs more than once."
+Executability: Fully Executable
+Operations:
+  - id: $count_ietestcd
+    operator: record_count
+    domain: TI
+    group:
+      - IETESTCD
+  - operator: max
+    name: $count_ietestcd
+    id: $max_count_ietestcd
+Outcome:
+  Message: An IETESTCD value occurs more than once in TI while TIVERS is empty.
+  Output Variables:
+    - IETESTCD
+    - TIVERS
+Rule Type: Record Data
+Scope:
+  Classes:
+    Include:
+      - TRIAL DESIGN
+  Domains:
+    Include:
+      - TI
+Sensitivity: Group
+Grouping_Variables:
+  - IETESTCD

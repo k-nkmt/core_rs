@@ -1,0 +1,29 @@
+Authorities:
+  - Organization: Synthetic
+    Standards:
+      - Name: SDTMIG
+        Version: '3.4'
+Check:
+  all:
+    - name: DM
+      operator: not_exists
+Core:
+  Id: SYNTH-COMP-004
+  Status: Draft
+  Version: '1'
+Description: "Synthetic fixture: flag a submission that does not include the DM dataset."
+Executability: Fully Executable
+Outcome:
+  Message: The required DM dataset is not present in the submission.
+  Output Variables:
+    - DM
+Rule Type: Domain Presence Check
+Scope:
+  Classes:
+    Include:
+      - ALL
+  Domains:
+    Include:
+      - ALL
+  Use Case: INDH
+Sensitivity: Study

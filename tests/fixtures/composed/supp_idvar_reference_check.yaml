@@ -1,0 +1,47 @@
+Authorities:
+  - Organization: Synthetic
+    Standards:
+      - Name: SDTMIG
+        Version: '3.4'
+Check:
+  all:
+    - name: RDOMAIN
+      operator: exists
+    - name: IDVAR
+      operator: non_empty
+    - name: IDVAR
+      operator: is_not_contained_by
+      value: $rdomain_variables
+Core:
+  Id: SYNTH-COMP-005
+  Status: Draft
+  Version: '1'
+Description: "Synthetic fixture: flag SUPP-- records whose IDVAR does not name a variable of the referenced parent dataset."
+Executability: Fully Executable
+Match Datasets:
+  - Child: true
+    Keys:
+      - USUBJID
+      - IDVAR
+      - IDVARVAL
+    Name: SUPP--
+Operations:
+  - domain: SUPP--
+    id: $rdomain_variables
+    name: RDOMAIN
+    operator: referenced_domain_variable_names
+Outcome:
+  Message: IDVAR in SUPP-- is not a variable of the dataset identified by RDOMAIN.
+  Output Variables:
+    - IDVAR
+    - RDOMAIN
+Rule Type: Record Data
+Scope:
+  Classes:
+    Include:
+      - RELATIONSHIP
+  Domains:
+    Include:
+      - SUPP--
+  Use Case: INDH, PROD
+Sensitivity: Record

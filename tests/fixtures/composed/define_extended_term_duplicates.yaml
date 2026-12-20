@@ -1,0 +1,31 @@
+Authorities:
+  - Organization: Synthetic
+    Standards:
+      - Name: SDTMIG
+        Version: '3.4'
+Check:
+  all:
+    - name: $duplicate_extended_terms
+      operator: non_empty
+Core:
+  Id: SYNTH-COMP-017
+  Status: Draft
+  Version: '1'
+Description: "Synthetic fixture: flag Define-XML extended terms that duplicate existing controlled terminology."
+Executability: Fully Executable
+Operations:
+  - id: $duplicate_extended_terms
+    operator: define_extended_terms_in_ct
+Outcome:
+  Message: An extended term duplicates a term already present in the controlled terminology.
+  Output Variables:
+    - $duplicate_extended_terms
+Rule Type: Record Data
+Scope:
+  Classes:
+    Include:
+      - ALL
+  Domains:
+    Include:
+      - ALL
+Sensitivity: Study

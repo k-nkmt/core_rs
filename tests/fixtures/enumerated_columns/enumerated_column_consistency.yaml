@@ -1,0 +1,30 @@
+Authorities:
+  - Organization: Synthetic
+    Standards:
+      - Name: SDTMIG
+        Version: '3.4'
+Check:
+  all:
+    - name: TSVAL
+      operator: inconsistent_enumerated_columns
+Core:
+  Id: SYNTH-ENUM-001
+  Status: Draft
+  Version: '1'
+Description: "Synthetic fixture: flag rows where enumerated value columns are populated non-contiguously."
+Executability: Fully Executable
+Outcome:
+  Message: An earlier enumerated TSVAL column is empty while a later one is populated.
+  Output Variables:
+    - TSGRPID
+    - TSPARMCD
+    - TSVAL
+Rule Type: Record Data
+Scope:
+  Classes:
+    Include:
+      - TRIAL DESIGN
+  Domains:
+    Include:
+      - TS
+Sensitivity: Record

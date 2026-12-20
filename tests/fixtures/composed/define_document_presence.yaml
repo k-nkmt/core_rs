@@ -1,0 +1,26 @@
+Authorities:
+  - Organization: Synthetic
+    Standards:
+      - Name: SDTMIG
+        Version: '3.4'
+Check:
+  all:
+    - name: define.xml
+      operator: not_exists
+Core:
+  Id: SYNTH-COMP-012
+  Status: Draft
+  Version: '1'
+Description: "Synthetic fixture: flag a submission without a Define-XML document."
+Executability: Fully Executable
+Outcome:
+  Message: The Define-XML document is not present in the submission.
+Rule Type: Record Data
+Scope:
+  Classes:
+    Include:
+      - ALL
+  Domains:
+    Include:
+      - ALL
+Sensitivity: Study

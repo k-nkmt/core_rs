@@ -1,0 +1,32 @@
+Authorities:
+  - Organization: Synthetic
+    Standards:
+      - Name: SDTMIG
+        Version: '3.4'
+Check:
+  all:
+    - name: TIVERS
+      operator: exists
+    - name: IETESTCD
+      operator: is_not_unique_set
+      value: TIVERS
+Core:
+  Id: SYNTH-UNQ-001
+  Status: Draft
+  Version: '1'
+Description: "Synthetic fixture: flag duplicate criterion identifiers within a version reference."
+Executability: Fully Executable
+Outcome:
+  Message: IETESTCD is not unique within TIVERS.
+  Output Variables:
+    - IETESTCD
+    - TIVERS
+Rule Type: Record Data
+Scope:
+  Classes:
+    Include:
+      - TRIAL DESIGN
+  Domains:
+    Include:
+      - TI
+Sensitivity: Record

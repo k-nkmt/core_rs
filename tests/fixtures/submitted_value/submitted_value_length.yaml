@@ -1,0 +1,60 @@
+Authorities:
+  - Organization: Synthetic
+    Standards:
+      - Name: SDTMIG
+        Version: '3.4'
+Check:
+  all:
+    - name: variable_data_type
+      operator: equal_to
+      value: Char
+      value_is_literal: true
+    - any:
+        - all:
+            - name: $max_variable_value_length
+              operator: greater_than
+              value: 0
+            - name: variable_length
+              operator: greater_than
+              value: $max_variable_value_length
+        - all:
+            - any:
+                - name: $max_variable_value_length
+                  operator: equal_to
+                  value: 0
+                - name: $max_variable_value_length
+                  operator: empty
+            - name: variable_length
+              operator: greater_than
+              value: 1
+Core:
+  Id: SYNTH-SUB-001
+  Status: Draft
+  Version: '1'
+Description: "Synthetic fixture: flag character variables whose declared length exceeds the longest submitted value."
+Executability: Fully Executable
+Operations:
+  - id: $max_variable_value_length
+    name: variable_value_length
+    operator: max
+    group:
+      - variable_name
+    use_rule_type_table: true
+Outcome:
+  Message: Variable length exceeds the maximum length of the submitted values.
+  Output Variables:
+    - variable_name
+    - $max_variable_value_length
+    - variable_length
+Rule Type: Value Check with Variable Metadata
+Scope:
+  Classes:
+    Include:
+      - RELATIONSHIP
+  Domains:
+    Include:
+      - SUPP--
+      - RELREC
+Sensitivity: Group
+Grouping_Variables:
+  - variable_name

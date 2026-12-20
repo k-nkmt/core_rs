@@ -1,0 +1,58 @@
+Authorities:
+  - Organization: Synthetic
+    Standards:
+      - Name: SDTMIG
+        Version: '3.4'
+Check:
+  any:
+    - all:
+        - name: TAETORD
+          operator: exists
+        - name: TAETORD
+          operator: non_empty
+        - name: TAETORD
+          operator: is_not_contained_by
+          value: $ta_taetord_for_arm
+    - all:
+        - name: TAETORD
+          operator: exists
+        - name: TAETORD
+          operator: non_empty
+        - name: TAETORD
+          operator: is_not_ordered_set
+          value:
+            - USUBJID
+Core:
+  Id: SYNTH-COMP-014
+  Status: Draft
+  Version: '1'
+Description: "Synthetic fixture: flag records whose element order does not match the TA definition for the arm."
+Executability: Fully Executable
+Match Datasets:
+  - Join Type: LEFT
+    Keys:
+      - USUBJID
+    Name: DM
+Operations:
+  - domain: TA
+    group:
+      - ARM
+    id: $ta_taetord_for_arm
+    name: TAETORD
+    operator: distinct
+Outcome:
+  Message: TAETORD does not match the element order defined in TA for the record's ARM.
+  Output Variables:
+    - USUBJID
+    - TAETORD
+    - ARM
+Rule Type: Record Data
+Scope:
+  Classes:
+    Include:
+      - ALL
+  Domains:
+    Exclude:
+      - TA
+      - DM
+Sensitivity: Record
